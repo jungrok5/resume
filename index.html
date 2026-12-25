@@ -382,7 +382,7 @@
           "item": {
             "@type": "CreativeWork",
             "name": "WARLORD",
-            "description": "전투를 앞둔 장군이 병사들에게 말하는 35초 단편. 생성은 재료까지만: 인물 모델과 기본 동작은 Varco 3D, 목소리와 소리는 ElevenLabs로 생성하고, 표정·카메라·조명·물리는 Claude Code로 짠 코드로 계산해 Blender로 렌더. 영상 생성 AI는 쓰지 않음. 닿는 순간을 물리로 계산: 칼자루를 쥔 손가락은 접촉을 계산해 맞추고, 망토·모피·머리카락·수염은 키 애니메이션 대신 XPBD 솔버로 시뮬레이션. 말하는 얼굴과 자동 검사: 표정 53개를 가진 얼굴의 입술을 대사의 발음 시점에 맞추고, 관절 한계·발 미끄러짐·천 관통을 수치로 검사한 뒤 렌더.",
+            "description": "전투를 앞둔 장군이 병사들에게 말하는 35초 단편. 연출부터 물리까지 코드로 제작: 표정·카메라·조명·물리는 Claude Code로 짠 코드로 계산해 Blender로 렌더. 영상 생성 AI는 쓰지 않음. 닿는 순간을 물리로 계산: 칼자루를 쥔 손가락은 접촉을 계산해 맞추고, 망토·모피·머리카락·수염은 키 애니메이션 대신 XPBD 솔버로 시뮬레이션. 말하는 얼굴과 자동 검사: 표정 53개를 가진 얼굴의 입술을 대사의 발음 시점에 맞추고, 관절 한계·발 미끄러짐·천 관통을 수치로 검사한 뒤 렌더.",
             "author": {
               "@id": "https://jungrok5.github.io/resume/#person"
             },
@@ -395,7 +395,7 @@
           "item": {
             "@type": "CreativeWork",
             "name": "A Light Touch",
-            "description": "등불 축제의 밤, 빛나는 홀씨 하나가 손끝에 내려앉는 27초 단편. 움직임을 물리로 계산: 손가락·망토·볼살과 머리카락 42,000가닥을 키 애니메이션 대신 전용 솔버로 계산해 Blender로 렌더. 영상 생성 AI는 쓰지 않음. 어색함을 수치로 바꿔 해결: 머리카락 떨림, 발 미끄러짐, 화면 깜빡임을 재는 검사 코드를 두고 에이전트가 원인을 찾아 고침. 머리카락이 프레임마다 방향을 뒤집는 비율 40~50% → 3~12%. 생성은 재료까지만: 인물과 배경 그림은 Varco 3D, 음악과 효과음은 ElevenLabs로 생성하고, 연출·물리·렌더는 Claude Code로 짠 코드로 제작.",
+            "description": "등불 축제의 밤, 빛나는 홀씨 하나가 손끝에 내려앉는 27초 단편. 움직임을 물리로 계산: 손가락·망토·볼살과 머리카락 42,000가닥을 키 애니메이션 대신 전용 솔버로 계산해 Blender로 렌더. 영상 생성 AI는 쓰지 않음. 어색함을 수치로 바꿔 해결: 머리카락 떨림, 발 미끄러짐, 화면 깜빡임을 재는 검사 코드를 두고 에이전트가 원인을 찾아 고침. 머리카락이 프레임마다 방향을 뒤집는 비율 40~50% → 3~12%.",
             "author": {
               "@id": "https://jungrok5.github.io/resume/#person"
             },
@@ -1205,7 +1205,7 @@
         </div>
       </div>
       <ul class="bul">
-        <li><b>생성은 재료까지만</b>: 인물 모델과 기본 동작은 Varco 3D, 목소리와 소리는 ElevenLabs로 생성하고, 표정·카메라·조명·물리는 Claude Code로 짠 코드로 계산해 Blender로 렌더. 영상 생성 AI는 쓰지 않음</li>
+        <li><b>연출부터 물리까지 코드로 제작</b>: 표정·카메라·조명·물리는 Claude Code로 짠 코드로 계산해 Blender로 렌더. 영상 생성 AI는 쓰지 않음</li>
         <li><b>닿는 순간을 물리로 계산</b>: 칼자루를 쥔 손가락은 접촉을 계산해 맞추고, 망토·모피·머리카락·수염은 키 애니메이션 대신 XPBD 솔버로 시뮬레이션</li>
         <li><b>말하는 얼굴과 자동 검사</b>: <span class="metric">표정 53개</span>를 가진 얼굴의 입술을 대사의 발음 시점에 맞추고, 관절 한계·발 미끄러짐·천 관통을 수치로 검사한 뒤 렌더</li>
       </ul>
@@ -1227,7 +1227,6 @@
       <ul class="bul">
         <li><b>움직임을 물리로 계산</b>: 손가락·망토·볼살과 머리카락 <span class="metric">42,000가닥</span>을 키 애니메이션 대신 전용 솔버로 계산해 Blender로 렌더. 영상 생성 AI는 쓰지 않음</li>
         <li><b>어색함을 수치로 바꿔 해결</b>: 머리카락 떨림, 발 미끄러짐, 화면 깜빡임을 재는 검사 코드를 두고 에이전트가 원인을 찾아 고침. 머리카락이 프레임마다 방향을 뒤집는 비율 <span class="metric">40~50% → 3~12%</span></li>
-        <li><b>생성은 재료까지만</b>: 인물과 배경 그림은 Varco 3D, 음악과 효과음은 ElevenLabs로 생성하고, 연출·물리·렌더는 Claude Code로 짠 코드로 제작</li>
       </ul>
     </div>
 
@@ -1499,7 +1498,7 @@
     <div class="exp">WARLORD: 전투를 앞둔 장군이 병사들에게 말하는 35초 단편 <span class="m">· <a href="https://skills.num2323.com/works/digital-actor/" target="_blank" rel="noopener">skills.num2323.com/works/digital-actor</a></span></div>
     <div class="tech">기술: Python, Blender(Cycles), Varco 3D, ElevenLabs, Claude Code</div>
     <ul>
-      <li>생성은 재료까지만: 인물 모델과 기본 동작은 Varco 3D, 목소리와 소리는 ElevenLabs로 생성하고, 표정·카메라·조명·물리는 Claude Code로 짠 코드로 계산해 Blender로 렌더. 영상 생성 AI는 쓰지 않음</li>
+      <li>연출부터 물리까지 코드로 제작: 표정·카메라·조명·물리는 Claude Code로 짠 코드로 계산해 Blender로 렌더. 영상 생성 AI는 쓰지 않음</li>
       <li>닿는 순간을 물리로 계산: 칼자루를 쥔 손가락은 접촉을 계산해 맞추고, 망토·모피·머리카락·수염은 키 애니메이션 대신 XPBD 솔버로 시뮬레이션</li>
       <li>말하는 얼굴과 자동 검사: 표정 53개를 가진 얼굴의 입술을 대사의 발음 시점에 맞추고, 관절 한계·발 미끄러짐·천 관통을 수치로 검사한 뒤 렌더</li>
     </ul>
@@ -1509,7 +1508,6 @@
     <ul>
       <li>움직임을 물리로 계산: 손가락·망토·볼살과 머리카락 42,000가닥을 키 애니메이션 대신 전용 솔버로 계산해 Blender로 렌더. 영상 생성 AI는 쓰지 않음</li>
       <li>어색함을 수치로 바꿔 해결: 머리카락 떨림, 발 미끄러짐, 화면 깜빡임을 재는 검사 코드를 두고 에이전트가 원인을 찾아 고침. 머리카락이 프레임마다 방향을 뒤집는 비율 40~50% → 3~12%</li>
-      <li>생성은 재료까지만: 인물과 배경 그림은 Varco 3D, 음악과 효과음은 ElevenLabs로 생성하고, 연출·물리·렌더는 Claude Code로 짠 코드로 제작</li>
     </ul>
 
     <div class="exp">machine-wilds: 코드로 조립한 거대 보행 기계들 사이를 브라우저에서 걸어 다니는 3D 세계 <span class="m">· 공개 · <a href="https://wilds.num2323.com/" target="_blank" rel="noopener">wilds.num2323.com</a></span></div>
@@ -2226,7 +2224,7 @@
 <ul>
 <li><strong>무엇</strong>: 눈 덮인 벌판에서 전투를 앞둔 장군이 병사들에게 말하는 단편. 한 인물의 얼굴과 목소리로 끌고 간다.</li>
 <li><strong>기술</strong>: Python · Blender(Cycles) · Varco 3D · ElevenLabs · Claude Code · <a href="https://skills.num2323.com/works/digital-actor/" target="_blank" rel="noopener">skills.num2323.com/works/digital-actor</a></li>
-<li><strong>생성은 재료까지만</strong>: 인물 모델과 기본 동작은 Varco 3D, 목소리와 소리는 ElevenLabs로 생성하고, 표정·카메라·조명·물리는 Claude Code로 짠 코드로 계산해 Blender로 렌더. 영상 생성 AI는 쓰지 않음.</li>
+<li><strong>연출부터 물리까지 코드로 제작</strong>: 표정·카메라·조명·물리는 Claude Code로 짠 코드로 계산해 Blender로 렌더. 영상 생성 AI는 쓰지 않음.</li>
 <li><strong>닿는 순간을 물리로 계산</strong>: 칼자루를 쥔 손가락은 접촉을 계산해 맞추고, 망토·모피·머리카락·수염은 키 애니메이션 대신 XPBD 솔버로 시뮬레이션.</li>
 <li><strong>말하는 얼굴과 자동 검사</strong>: 표정 53개를 가진 얼굴의 입술을 대사의 발음 시점에 맞추고, 관절 한계·발 미끄러짐·천 관통을 수치로 검사한 뒤 렌더.</li>
 <li><strong>재사용</strong>: 제작 과정을 Claude Code 스킬로 정리. 같은 방식으로 나이와 체형, 목소리가 다른 등대지기 단편도 제작.</li>
@@ -2246,7 +2244,6 @@
 <li><strong>기술</strong>: Python · Blender(Cycles) · Varco 3D · ElevenLabs · Claude Code · <a href="https://skills.num2323.com/works/soft-touch-film/" target="_blank" rel="noopener">skills.num2323.com/works/soft-touch-film</a></li>
 <li><strong>움직임을 물리로 계산</strong>: 손가락·망토·볼살과 머리카락 42,000가닥을 키 애니메이션 대신 전용 솔버로 계산해 Blender로 렌더. 영상 생성 AI는 쓰지 않음.</li>
 <li><strong>어색함을 수치로 바꿔 해결</strong>: 머리카락 떨림, 발 미끄러짐, 화면 깜빡임을 재는 검사 코드를 두고 에이전트가 원인을 찾아 고침. 머리카락이 프레임마다 방향을 뒤집는 비율 40~50% → 3~12%.</li>
-<li><strong>생성은 재료까지만</strong>: 인물과 배경 그림은 Varco 3D, 음악과 효과음은 ElevenLabs로 생성하고, 연출·물리·렌더는 Claude Code로 짠 코드로 제작.</li>
 <li><strong>솔버</strong>: 망토는 XPBD, 볼살은 neo-Hookean 사면체 격자, 머리카락은 가이드 460가닥을 시뮬레이션해 42,000가닥으로 확장.</li>
 </ul>
 <hr />

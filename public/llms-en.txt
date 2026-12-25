@@ -102,8 +102,7 @@ Full detail (Korean): https://jungrok5.github.io/resume/llms-full.txt
   numbers before rendering. https://skills.num2323.com/en/works/digital-actor/
 - **A Light Touch**: 27-second short in which a glowing seed lands on a fingertip on the night of a lantern festival.
   Python, Blender (Cycles), Varco 3D, ElevenLabs, Claude Code. Cloak, cheek and 42,000 hairs are moved by solvers. Agents
-  measured the hair's jitter and fixed its cause: direction flips between frames fell from 40-50% to 3-12%. Only the
-  character, backdrops and sound were generated. https://skills.num2323.com/en/works/soft-touch-film/
+  measured the hair's jitter and fixed its cause: direction flips between frames fell from 40-50% to 3-12%. https://skills.num2323.com/en/works/soft-touch-film/
 - **machine-wilds**: 3D world you walk through in the browser among giant walking machines assembled from code.
   WebGPU, WebGL 2, GLSL, three.js, Node, Playwright, ffmpeg. A patrolling machine's pose is a pure function of the
   world clock, and every machine must pass 27 automated limits before anything is rendered (planted feet slip 0.00 mm).
