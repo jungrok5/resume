@@ -84,12 +84,32 @@
     },
     {
       "@type": "VideoObject",
+      "@id": "https://jungrok5.github.io/resume/#warlord-video",
+      "name": "WARLORD — 전투를 앞둔 장군이 병사들에게 말하는 35초 단편",
+      "description": "개인 프로젝트 WARLORD의 전체 영상. 손가락·망토·머리카락의 접촉을 물리로 계산한 인물 단편.",
+      "thumbnailUrl": "https://jungrok5.github.io/resume/warlord/warlord.jpg",
+      "contentUrl": "https://jungrok5.github.io/resume/warlord/warlord.mp4",
+      "uploadDate": "2026-12-25",
+      "creator": { "@id": "https://jungrok5.github.io/resume/#person" }
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://jungrok5.github.io/resume/#light-touch-video",
+      "name": "A Light Touch — 등불 축제의 밤, 빛나는 홀씨 하나가 손끝에 내려앉는 27초 단편",
+      "description": "개인 프로젝트 A Light Touch의 전체 영상. 머리카락·망토·볼살의 움직임을 전용 솔버로 계산한 단편.",
+      "thumbnailUrl": "https://jungrok5.github.io/resume/light-touch/light-touch.jpg",
+      "contentUrl": "https://jungrok5.github.io/resume/light-touch/light-touch.mp4",
+      "uploadDate": "2026-12-25",
+      "creator": { "@id": "https://jungrok5.github.io/resume/#person" }
+    },
+    {
+      "@type": "VideoObject",
       "@id": "https://jungrok5.github.io/resume/#machine-wilds-video",
-      "name": "machine-wilds — 영화 「쇠울림 골짜기」 발췌",
-      "description": "개인 프로젝트 machine-wilds의 엔진이 그린 영화 「쇠울림 골짜기」(2분 47초)에서 10장면 27초를 발췌한 무음 영상.",
+      "name": "machine-wilds — 45초 발췌",
+      "description": "개인 프로젝트 machine-wilds의 엔진이 그린 45초 무음 영상.",
       "thumbnailUrl": "https://jungrok5.github.io/resume/machine-wilds/film_highlights.jpg",
       "contentUrl": "https://jungrok5.github.io/resume/machine-wilds/film_highlights.mp4",
-      "uploadDate": "2026-11-20",
+      "uploadDate": "2026-12-25",
       "creator": { "@id": "https://jungrok5.github.io/resume/#person" }
     },
     {
@@ -301,7 +321,7 @@
       "@type": "ItemList",
       "@id": "https://jungrok5.github.io/resume/#projects",
       "name": "개인 프로젝트 (GitHub)",
-      "numberOfItems": 8,
+      "numberOfItems": 11,
       "itemListOrder": "https://schema.org/ItemListOrderAscending",
       "itemListElement": [
         {
@@ -327,7 +347,7 @@
           "item": {
             "@type": "SoftwareSourceCode",
             "name": "mmo-server-explained",
-            "description": "MMO 서버·네트워크 12개 주제를 코드로 그린 설명 영상. 영상 파일이 아니라 코드로 그리는 웹 페이지로, 모든 프레임이 시간의 순수 함수라 브라우저에서 바로 재생·탐색되고 같은 페이지를 헤드리스 렌더링으로 MP4로 굽는다. MMO 서버·네트워크 12개 주제(서버 틱, 보스 렉, TCP 재전송, Nagle, 러버밴딩 등)를 주제마다 영상·설명·용어집 세트와 모바일 세로 영상으로 제작하고 전문가 관점 검수 단계를 거쳤다. 설명 방식 7가지를 3D(WebGL)로 실험해 주제마다 맞는 방식을 골라 적용했고, 제작 과정을 Claude Code 스킬(motion-skills 레포의 tech-motion-explainer)로 만들어 같은 형식·품질로 반복 제작한다. 사이트: https://jungrok5.github.io/mmo-server-explained/",
+            "description": "MMO 서버·네트워크 12개 주제를 코드로 그린 설명 영상. 영상 파일이 아니라 코드로 그리는 웹 페이지로, 모든 프레임이 시간의 순수 함수라 브라우저에서 바로 재생·탐색되고 같은 페이지를 헤드리스 렌더링으로 MP4로 굽는다. MMO 서버·네트워크 12개 주제(서버 틱, 보스 렉, TCP 재전송, Nagle, 러버밴딩 등)를 주제마다 영상·설명·용어집 세트와 모바일 세로 영상으로 제작하고 전문가 관점 검수 단계를 거쳤다. 설명 방식 7가지를 3D(WebGL)로 실험해 주제마다 맞는 방식을 골라 적용했고, 제작 과정을 Claude Code 스킬로 만들어 같은 형식·품질로 반복 제작한다. 사이트: https://jungrok5.github.io/mmo-server-explained/",
             "programmingLanguage": [
               "HTML Canvas",
               "three.js (WebGL)",
@@ -346,21 +366,61 @@
           "@type": "ListItem",
           "position": 3,
           "item": {
-            "@type": "SoftwareSourceCode",
-            "name": "machine-wilds",
-            "description": "AI(Claude Code)로 만든 디퍼드 WebGL 2 엔진으로 실사 스캔 세계와 그 지형을 걷는 거대 보행 기계를 만드는 Claude Code 스킬. 구현: 디퍼드 렌더러: 세 단계로 키운 엔진. living-realm(외부 에셋 없이 HTML 한 파일, 모두 로드 시 생성)에서 렌더러를 만들고, scanned-realm에서 실사 스캔을 받아들이고, machine-wilds에서 지형 기복 · 안개 · 기계를 더함. 한 프레임은 G-buffer(RGBA8 3장), 3단 계단식 그림자, 반해상도 AO, 그림자를 따라 진행하는 볼류메트릭 안개, 화면 공간 간접광, 조명 한 패스, 물 · 파티클, 시간적 업샘플링, 블룸 · 노출 적응 · AgX 톤매핑 순. 하루의 시각과 날씨(맑음 · 비 · 눈 · 안개 · 연무)는 유니폼 몇 개로 바뀜. 구현: 실사 스캔 파이프라인: Poly Haven CC0 스캔(표면 · 모델 · 잎 아틀라스)을 세계마다 목록으로 받아 머티리얼 레이어로 다시 구워, 비 · 웅덩이 · 이끼 · 눈을 모든 스캔이 같은 식으로 받게 함. 모델은 인스턴싱하고 로드 시 meshoptimizer로 LOD를 만들어 삼각형이 화면에서 약 2픽셀 폭이 되는 단계를 고름. 스캔은 저장소에 넣지 않고 페이지가 Poly Haven에서 바로 읽으며, 걷기는 다운로드를 기다리지 않음. 구현: 기계를 코드로 조립한 기구: 다리는 평면 관절 사슬을 닫힌 식 IK로 풀고, 구동 관절마다 유압 실린더 고정점을 가동 범위 전체에서 피스톤이 15% 이상 남도록 탐색. 기계 한 대 최대 103개 뼈를 float 텍스처로 GPU 스키닝, 3단 LOD(예: 127k / 36k / 13k 삼각형). 구현: 걸음은 시간의 순수 함수: 기계 자세를 세계 시각 t만으로 계산(프레임 간 상태 없음). 발은 지형의 실제 높이 · 경사에 디디고 디딘 발은 월드에 고정, 몸통 높이 · 기울기는 디딘 발에서 계산. 플레이어의 2족 기계만 입력을 따르는 상태 기반 보행(체공 구간이 있는 달리기, 다리 도달 거리로 골반 높이 제한). 구현: 렌더 전 자동 검사: 같은 걸음 코드를 브라우저 없이 Node에서 돌려 기계마다 한 바퀴를 한계값 27개(디딘 발 미끄러짐 4 mm, 피스톤 15%, 결정성 1e-9, 큰 동작의 예비 · 회복 등)로 판정하고 시험 코스(경사로 · 턱 · 옆경사 · 도랑 · 둔덕)도 통과시킴. 실패하면 한계값이 아니라 기계의 숫자나 길을 고침. 한계: 개발 환경에 GPU가 없어 실제 GPU의 프레임 속도는 측정하지 못했고, 대신 드로우콜 · 삼각형 · 패스 수 예산(medium 기준 한 화면 580콜 · 4.2 M 삼각형)을 자동 검사로 관리. 기계 등불은 자기 그림자가 없어 빛기둥이 나무 뒤로 새고, 한 화면 동적 조명은 12개까지, 카메라가 빛 원뿔 안에 들어가면 경계가 각지게 보임(영상은 카메라 배치로 피함). 기계는 정해진 길을 도는 결정적 시뮬레이션이라 서로를 실시간으로 피하지 않고 길 간격을 오프라인 검사로 보장. 최적화: 실시간 프레임: 재질을 텍스처 배열 2개로 묶어 집 한 채(돌 · 회벽 · 목재 · 기와 · 유리 · 철)를 드로우콜 1개로 그림. 그림자 단계는 0단 매 프레임, 1단 2프레임, 2단 4프레임마다 갱신해 프레임당 약 1.75회. 내부 해상도를 캔버스의 40–100 %로 두고 시간적 업샘플링으로 되살리며, 거버너가 초당 두 번 프레임 속도를 보고 0.1씩 조절. 바람 · 비 · 눈 · 새 같은 파티클은 버텍스 셰이더 안의 시간 함수라 CPU 계산과 버퍼 업로드가 0. 하늘 산란은 해나 대기가 바뀔 때만 256 × 128 표로 다시 계산. 스캔 전부를 합쳐 한 화면 0.1–0.3 M 삼각형. 최적화: 휴대폰 화질: \"휴대폰에서 첫 화면부터 초점이 나간 듯 흐리다\"는 피드백을 휴대폰 화면 크기 그대로 재현해 원인 세 가지를 찾음: 1170 px 화면을 230–350 px로 그림, 업샘플링이 프레임을 같은 비중으로 섞어 멈춰 있어도 선명해지지 않음, 텍스처를 작은 프레임 기준 밉으로 읽음. CSS 픽셀당 2픽셀 · 30 fps 목표, 샘플이 떨어진 거리로 가중, Catmull-Rom 히스토리, log2(배율) 밉 바이어스로 고침. 최적화: GPU 없는 렌더: 클라우드 컨테이너(CPU 렌더)에서 영상 3,857프레임을 그려야 해서 품질 항목을 하나씩 바꿔 측정. 해상도를 줄여도 프레임 시간이 거의 그대로(8.7초 → 7.7초)라 픽셀이 아니라 그림자 지도가 비용의 절반임을 규명, 2048 → 1024로 프레임당 8.7초 → 4.1초(화질 차이 없음). 2개 프로세스 병렬 렌더. 결과: 19대 전부 한계값 통과(디딘 발 미끄러짐 실측 0.00 mm), 2분 47초 영화를 컨테이너 재시작 두 번을 겪고도 이어서 완성(프레임이 t의 함수라 어느 프레임부터든 재개). 같은 컷을 페이지가 실시간 재생(?film=1)하고, 라이브 데모는 스캔 101 MB를 걷는 동안 받아오며 오류 0. 엔진은 커밋 이력째 단독 레포로 분리. AI 활용: 역할 분담: 엔진 · 기계 · 영화 · 사이트까지 Claude Code 에이전트로 만듦. 무엇을 만들지, 어느 수준이면 되는지, 결과를 받아들일지는 직접 정하고 코드 작성 · 렌더 · 측정은 에이전트에게 맡김. \"영상이 뿌옇다\", \"휴대폰에서 흐리다\" 같은 눈으로 본 판단을 에이전트가 재현하고 측정할 수 있는 문제로 바꿔 원인을 찾게 함(그림자 지도 비용, 휴대폰 해상도 세 가지 원인이 이렇게 나옴). AI 활용: 에이전트가 스스로 검증하게 한 장치: GPU 없는 컨테이너에서도 에이전트가 결과를 확인할 수 있게 판정을 먼저 코드로 둠: Node 걸음 검사(한계값 27개), 렌더 검사(check OK), 드로우콜 · 삼각형 예산, 사방에서 돌려 본 캐스트 시트. \"한계값을 느슨하게 하지 말고 기계의 숫자를 고칠 것\", \"이번 실행이 쓴 로그로만 판정할 것\"을 CLAUDE.md에 규칙으로 두어 검사를 우회하지 못하게 함. 변경은 모두 브랜치와 PR로 올리고 머지는 사람이 함. AI 활용: 재사용과 누적: 결과물을 Claude Code 스킬(SKILL.md, 엔진, 검사 도구, 참고 노트)로 묶어, 주제 한 줄을 주면 에이전트가 새 장소와 새 기계를 설계하고 같은 검사를 통과시켜 세계를 만듦. 겪은 실패와 고친 방법을 LESSONS 노트(61항목)로 남겨 다음 세션의 에이전트가 같은 실수를 반복하지 않게 함. 영상은 생성 모델이 아니라 엔진이 프레임마다 그림. 예제 「쇠울림 골짜기」: 640 m 골짜기에 기계 8종 19대(키 73 m · 5,200 t 중계소 포함), 플레이어의 2족 보행 기계와 1인칭 · 3인칭 · 탑뷰 카메라. motion-skills 레포의 스킬에서 출발해 커밋 이력과 함께 단독 레포로 분리. 사이트: https://jungrok5.github.io/machine-wilds/",
-            "programmingLanguage": ["WebGL 2", "GLSL", "three.js", "JavaScript", "Node", "Playwright", "ffmpeg", "Claude Code"],
+            "@type": "CreativeWork",
+            "name": "skills",
+            "description": "AI 에이전트와 코드로 만든 영상·3D·인터랙티브 작품을 모은 웹사이트. 영상 생성 AI가 아니라 코드로 제작: Claude Code 에이전트가 짠 코드로 장면과 움직임, 물리를 계산해 프레임을 렌더. 한 장면, 한 동작만 골라 고치고 다시 계산할 수 있음. 사람은 기준을, 에이전트는 구현을: 무엇을 만들지와 통과 기준을 정하면 에이전트가 코드 작성·렌더·측정을 반복. 결과는 수치 검사와 프레임 단위 검수로 판정. 만든 방법을 스킬로 축적: 화풍마다 제작 순서와 검사 기준, 겪은 실패와 해결법을 Claude Code 스킬로 남겨 다음 작품에 재사용.",
             "author": {
               "@id": "https://jungrok5.github.io/resume/#person"
             },
-            "creativeWorkStatus": "공개",
-            "codeRepository": "https://github.com/jungrok5/machine-wilds",
-            "url": "https://jungrok5.github.io/machine-wilds/"
+            "creativeWorkStatus": "라이브 운영",
+            "url": "https://skills.num2323.com/"
           }
         },
         {
           "@type": "ListItem",
           "position": 4,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "WARLORD",
+            "description": "전투를 앞둔 장군이 병사들에게 말하는 35초 단편. 생성은 재료까지만: 인물 모델과 기본 동작은 Varco 3D, 목소리와 소리는 ElevenLabs로 생성하고, 표정·카메라·조명·물리는 Claude Code로 짠 코드로 계산해 Blender로 렌더. 영상 생성 AI는 쓰지 않음. 닿는 순간을 물리로 계산: 칼자루를 쥔 손가락은 접촉을 계산해 맞추고, 망토·모피·머리카락·수염은 키 애니메이션 대신 XPBD 솔버로 시뮬레이션. 말하는 얼굴과 자동 검사: 표정 53개를 가진 얼굴의 입술을 대사의 발음 시점에 맞추고, 관절 한계·발 미끄러짐·천 관통을 수치로 검사한 뒤 렌더.",
+            "author": {
+              "@id": "https://jungrok5.github.io/resume/#person"
+            },
+            "url": "https://skills.num2323.com/works/digital-actor/"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "A Light Touch",
+            "description": "등불 축제의 밤, 빛나는 홀씨 하나가 손끝에 내려앉는 27초 단편. 움직임을 물리로 계산: 손가락·망토·볼살과 머리카락 42,000가닥을 키 애니메이션 대신 전용 솔버로 계산해 Blender로 렌더. 영상 생성 AI는 쓰지 않음. 어색함을 수치로 바꿔 해결: 머리카락 떨림, 발 미끄러짐, 화면 깜빡임을 재는 검사 코드를 두고 에이전트가 원인을 찾아 고침. 머리카락이 프레임마다 방향을 뒤집는 비율 40~50% → 3~12%. 생성은 재료까지만: 인물과 배경 그림은 Varco 3D, 음악과 효과음은 ElevenLabs로 생성하고, 연출·물리·렌더는 Claude Code로 짠 코드로 제작.",
+            "author": {
+              "@id": "https://jungrok5.github.io/resume/#person"
+            },
+            "url": "https://skills.num2323.com/works/soft-touch-film/"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "@type": "SoftwareSourceCode",
+            "name": "machine-wilds",
+            "description": "코드로 조립한 거대 보행 기계들 사이를 브라우저에서 걸어 다니는 3D 세계. 엔진부터 AI 에이전트로 제작: 무엇을 만들지와 통과 기준, 결과 수용은 직접 정하고 엔진·기계·영상의 코드 작성과 렌더·측정은 Claude Code 에이전트가 담당. 영상 생성 AI는 쓰지 않고, 제작 과정은 스킬로 정리해 재사용. 디퍼드 렌더러: PC는 WebGPU, 휴대폰은 WebGL 2로 같은 세계를 그림. 실사 스캔(Poly Haven CC0)으로 만든 지형에 하루의 시각과 날씨, 안개·그림자·간접광 처리. 걸음은 시간의 순수 함수: 정해진 길을 도는 기계의 자세를 세계 시각만으로 계산해 어느 프레임이든 다시 계산 가능. 발은 지형의 실제 높이·경사에 디디고 디딘 발의 미끄러짐은 실측 0.00 mm. 렌더 전 자동 검사: 같은 걸음 코드를 브라우저 없이 Node에서 돌려 기계마다 한계값 27개로 판정. 통과하지 못하면 한계값이 아니라 기계를 고침.",
+            "programmingLanguage": ["WebGPU", "WebGL 2", "GLSL", "three.js", "Node", "Playwright", "ffmpeg"],
+            "author": {
+              "@id": "https://jungrok5.github.io/resume/#person"
+            },
+            "creativeWorkStatus": "공개",
+            "codeRepository": "https://github.com/jungrok5/machine-wilds",
+            "url": "https://wilds.num2323.com/"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
           "item": {
             "@type": "SoftwareSourceCode",
             "name": "AI 협업 개발 템플릿",
@@ -382,7 +442,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 5,
+          "position": 8,
           "item": {
             "@type": "SoftwareSourceCode",
             "name": "Hellfarm",
@@ -399,7 +459,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 6,
+          "position": 9,
           "item": {
             "@type": "SoftwareSourceCode",
             "name": "ZeroLlama",
@@ -416,7 +476,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 7,
+          "position": 10,
           "item": {
             "@type": "SoftwareSourceCode",
             "name": "ondevice-imagen",
@@ -436,7 +496,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 8,
+          "position": 11,
           "item": {
             "@type": "SoftwareSourceCode",
             "name": "one-scroll-bible",
@@ -498,7 +558,7 @@
           "name": "오정록의 개인 프로젝트에는 어떤 것이 있나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "개인 프로젝트는 8종입니다. 게임 렉 백서(jungrok5.github.io/mmo-lag-anatomy)는 온라인 게임 렉 원인 228가지를 13개 층으로 정리하고 원인마다 확인 방법·담당 팀·출처를 단 공개 백과(12개 언어)입니다. mmo-server-explained(jungrok5.github.io/mmo-server-explained)는 MMO 서버·네트워크 12개 주제를 코드로 그린 설명 영상으로, 브라우저에서 바로 재생되고 같은 페이지를 MP4로도 굽습니다. machine-wilds(jungrok5.github.io/machine-wilds)는 AI(Claude Code)로 만든 디퍼드 WebGL 2 엔진(living-realm에서 시작해 scanned-realm에서 실사 스캔을 더함)으로 실사 스캔 세계와 그 지형을 걷는 거대 보행 기계를 만드는 Claude Code 스킬로, 재질을 텍스처 배열로 묶어 집 한 채를 드로우콜 1개로 그리고, 기계의 자세를 시간의 순수 함수로 계산하고 렌더 전에 Node에서 기계마다 한계값 27개로 검사하며, GPU 없는 렌더에서 그림자 지도 비용을 찾아 프레임당 8.7초를 4.1초로 줄였습니다. Claude Code 에이전트와 개발하고 결과물을 스킬로 패키징했습니다. AI 협업 개발 템플릿(github.com/jungrok5/ai-code-collaboration-best-practices)은 Claude Code·Copilot·Cursor·Codex·Gemini 어떤 AI 도구로 작업해도 AGENTS.md 하나의 규칙을 읽고 같은 검사를 통과해야 main에 반영되게 하는 GitHub 협업 템플릿입니다. Hellfarm은 동시 1억 2,800만 마리 시뮬레이션을 실측한 핵앤슬래시 액션 게임(Godot·C#)이고, ZeroLlama는 8GB VRAM으로 35B급 모델을 구동하는 로컬 LLM 코딩 클라이언트(TypeScript·llama.cpp)입니다. ondevice-imagen은 Stable Diffusion을 안드로이드 네이티브로 구현한 온디바이스 이미지 생성 앱, one-scroll-bible은 200개 이상 언어를 지원하는 다국어 성경 웹(one-scroll-bible.com)입니다."
+            "text": "개인 프로젝트는 11종입니다. 게임 렉 백서(jungrok5.github.io/mmo-lag-anatomy)는 온라인 게임 렉 원인 228가지를 13개 층으로 정리하고 원인마다 확인 방법·담당 팀·출처를 단 공개 백과(12개 언어)입니다. mmo-server-explained(jungrok5.github.io/mmo-server-explained)는 MMO 서버·네트워크 12개 주제를 코드로 그린 설명 영상으로, 브라우저에서 바로 재생되고 같은 페이지를 MP4로도 굽습니다. skills(skills.num2323.com)는 AI 에이전트와 코드로 만든 영상·3D·인터랙티브 작품을 모은 웹사이트로, 영상 생성 AI가 아니라 Claude Code 에이전트가 짠 코드로 만들었고 화풍마다 제작 과정을 스킬로 정리했습니다. WARLORD(skills.num2323.com/works/digital-actor)는 전투를 앞둔 장군이 병사들에게 말하는 35초 단편으로, 손가락·망토·머리카락의 접촉을 물리로 계산했습니다. A Light Touch(skills.num2323.com/works/soft-touch-film)는 등불 축제의 밤, 빛나는 홀씨 하나가 손끝에 내려앉는 27초 단편으로, 머리카락·망토·볼살의 움직임을 전용 솔버로 계산했습니다. machine-wilds(wilds.num2323.com)는 코드로 조립한 거대 보행 기계들 사이를 브라우저에서 걸어 다니는 3D 세계로, 기계의 자세를 시간의 순수 함수로 계산하고 렌더 전에 기계마다 한계값 27개로 자동 검사합니다. AI 협업 개발 템플릿(github.com/jungrok5/ai-code-collaboration-best-practices)은 Claude Code·Copilot·Cursor·Codex·Gemini 어떤 AI 도구로 작업해도 AGENTS.md 하나의 규칙을 읽고 같은 검사를 통과해야 main에 반영되게 하는 GitHub 협업 템플릿입니다. Hellfarm은 동시 1억 2,800만 마리 시뮬레이션을 실측한 핵앤슬래시 액션 게임(Godot·C#)이고, ZeroLlama는 8GB VRAM으로 35B급 모델을 구동하는 로컬 LLM 코딩 클라이언트(TypeScript·llama.cpp)입니다. ondevice-imagen은 Stable Diffusion을 안드로이드 네이티브로 구현한 온디바이스 이미지 생성 앱, one-scroll-bible은 200개 이상 언어를 지원하는 다국어 성경 웹(one-scroll-bible.com)입니다."
           }
         },
         {
@@ -970,6 +1030,7 @@
       <li><b>난제 해결과 성능 최적화</b>: MMO 특유의 서버 난제를 풀고 프로파일링으로 CPU·메모리·네트워크·DB 병목을 제거해 동접·처리량을 수 배로 (한 필드 2,000 vs 2,000 대규모 전투, 거대 NPC 전투, 유저가 바꾸는 지형의 실시간 네비메시 재빌드, 캐릭터 충돌 처리, 3D 비행 네비게이션, 클라이언트 위임 분산 시뮬레이션·오너십 마이그레이션, 채널 없는 대규모 동시 서비스, 동접 4배 향상, DB 부하 개선)</li>
       <li>서버부터 <b>클라이언트·웹·DB·툴·개발 인프라·CI</b>까지 커버하는 실무</li>
       <li>신기술 빠른 습득·적응 + <b>AI 개발 도구(MCP·에이전트·로컬 LLM) 도입 주도</b></li>
+      <li><b>AI 에이전트로 기획부터 완성까지</b>: 목표와 검사 기준을 정하고 코드 작성·실행·측정은 에이전트에 맡겨 3D 세계와 단편 영상을 완성 (영상 생성 AI가 아니라 코드로 제작)</li>
     </ul>
   </section>
 
@@ -1119,31 +1180,75 @@
 
     <div class="job">
       <div class="job-head">
-        <div class="job-title"><a href="https://jungrok5.github.io/machine-wilds/" target="_blank" rel="noopener">machine-wilds</a> <span class="genre">AI(Claude Code)로 만든 디퍼드 WebGL 2 엔진으로 실사 스캔 세계와 그 지형을 걷는 거대 보행 기계를 만드는 Claude Code 스킬</span></div>
+        <div class="job-title"><a href="https://skills.num2323.com/" target="_blank" rel="noopener">skills</a> <span class="genre">AI 에이전트와 코드로 만든 영상·3D·인터랙티브 작품을 모은 웹사이트</span></div>
+        <div class="job-meta">라이브 · skills.num2323.com</div>
+      </div>
+      <div class="job-sub"><span class="stack">Claude Code 스킬 · Python · Blender · three.js(WebGL·WebGPU) · Canvas · ffmpeg</span></div>
+      <ul class="bul">
+        <li><b>영상 생성 AI가 아니라 코드로 제작</b>: Claude Code 에이전트가 짠 코드로 장면과 움직임, 물리를 계산해 프레임을 렌더. 한 장면, 한 동작만 골라 고치고 다시 계산할 수 있음</li>
+        <li><b>사람은 기준을, 에이전트는 구현을</b>: 무엇을 만들지와 통과 기준을 정하면 에이전트가 코드 작성·렌더·측정을 반복. 결과는 수치 검사와 프레임 단위 검수로 판정</li>
+        <li><b>만든 방법을 스킬로 축적</b>: 화풍마다 제작 순서와 검사 기준, 겪은 실패와 해결법을 Claude Code 스킬로 남겨 다음 작품에 재사용</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head">
+        <div class="job-title"><a href="https://skills.num2323.com/works/digital-actor/" target="_blank" rel="noopener">WARLORD</a> <span class="genre">전투를 앞둔 장군이 병사들에게 말하는 35초 단편</span></div>
+        <div class="job-meta">skills 수록작</div>
+      </div>
+      <div class="job-sub"><span class="stack">Python · Blender(Cycles) · Varco 3D · ElevenLabs · Claude Code</span></div>
+      <div class="shots shots--one">
+        <div>
+          <video src="warlord/warlord.mp4" poster="warlord/warlord.jpg" preload="none" loop muted playsinline controls></video>
+          <img class="print-img" src="warlord/warlord.jpg" alt="WARLORD 장면">
+          <span class="cap">WARLORD 전체 영상. 소리를 켜면 대사가 들림. <a href="https://skills.num2323.com/works/digital-actor/" target="_blank" rel="noopener" style="display:inline">작품 페이지</a></span>
+        </div>
+      </div>
+      <ul class="bul">
+        <li><b>생성은 재료까지만</b>: 인물 모델과 기본 동작은 Varco 3D, 목소리와 소리는 ElevenLabs로 생성하고, 표정·카메라·조명·물리는 Claude Code로 짠 코드로 계산해 Blender로 렌더. 영상 생성 AI는 쓰지 않음</li>
+        <li><b>닿는 순간을 물리로 계산</b>: 칼자루를 쥔 손가락은 접촉을 계산해 맞추고, 망토·모피·머리카락·수염은 키 애니메이션 대신 XPBD 솔버로 시뮬레이션</li>
+        <li><b>말하는 얼굴과 자동 검사</b>: <span class="metric">표정 53개</span>를 가진 얼굴의 입술을 대사의 발음 시점에 맞추고, 관절 한계·발 미끄러짐·천 관통을 수치로 검사한 뒤 렌더</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head">
+        <div class="job-title"><a href="https://skills.num2323.com/works/soft-touch-film/" target="_blank" rel="noopener">A Light Touch</a> <span class="genre">등불 축제의 밤, 빛나는 홀씨 하나가 손끝에 내려앉는 27초 단편</span></div>
+        <div class="job-meta">skills 수록작</div>
+      </div>
+      <div class="job-sub"><span class="stack">Python · Blender(Cycles) · Varco 3D · ElevenLabs · Claude Code</span></div>
+      <div class="shots shots--one">
+        <div>
+          <video src="light-touch/light-touch.mp4" poster="light-touch/light-touch.jpg" preload="none" loop muted playsinline controls></video>
+          <img class="print-img" src="light-touch/light-touch.jpg" alt="A Light Touch 장면">
+          <span class="cap">A Light Touch 전체 영상. 소리를 켜면 음악이 들림. <a href="https://skills.num2323.com/works/soft-touch-film/" target="_blank" rel="noopener" style="display:inline">작품 페이지</a></span>
+        </div>
+      </div>
+      <ul class="bul">
+        <li><b>움직임을 물리로 계산</b>: 손가락·망토·볼살과 머리카락 <span class="metric">42,000가닥</span>을 키 애니메이션 대신 전용 솔버로 계산해 Blender로 렌더. 영상 생성 AI는 쓰지 않음</li>
+        <li><b>어색함을 수치로 바꿔 해결</b>: 머리카락 떨림, 발 미끄러짐, 화면 깜빡임을 재는 검사 코드를 두고 에이전트가 원인을 찾아 고침. 머리카락이 프레임마다 방향을 뒤집는 비율 <span class="metric">40~50% → 3~12%</span></li>
+        <li><b>생성은 재료까지만</b>: 인물과 배경 그림은 Varco 3D, 음악과 효과음은 ElevenLabs로 생성하고, 연출·물리·렌더는 Claude Code로 짠 코드로 제작</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head">
+        <div class="job-title"><a href="https://wilds.num2323.com/" target="_blank" rel="noopener">machine-wilds</a> <span class="genre">코드로 조립한 거대 보행 기계들 사이를 브라우저에서 걸어 다니는 3D 세계</span></div>
         <div class="job-meta">공개 · PolyForm NC</div>
       </div>
-      <div class="job-sub"><span class="stack">WebGL 2 · GLSL · three.js · JavaScript · Node · Playwright · ffmpeg · Claude Code</span></div>
+      <div class="job-sub"><span class="stack">WebGPU · WebGL 2 · GLSL · three.js · Node · Playwright · ffmpeg</span></div>
       <div class="shots shots--one">
-        <a href="https://jungrok5.github.io/machine-wilds/?film=1" target="_blank" rel="noopener">
-          <video src="machine-wilds/film_highlights.mp4" poster="machine-wilds/film_highlights.jpg" autoplay loop muted playsinline controls></video>
-          <img class="print-img" src="machine-wilds/film_highlights.jpg" alt="machine-wilds 영화 「쇠울림 골짜기」 장면">
-          <span class="cap">영화 「쇠울림 골짜기」(2분 47초)에서 10장면 27초 발췌, 무음. 영상 생성 모델이 아니라 엔진이 모든 프레임을 그림(GPU 없는 컨테이너에서 3,857프레임 렌더). 클릭하면 페이지가 같은 영화를 실시간 재생</span>
+        <a href="https://wilds.num2323.com/" target="_blank" rel="noopener">
+          <video src="machine-wilds/film_highlights.mp4" poster="machine-wilds/film_highlights.jpg" preload="none" loop muted playsinline controls></video>
+          <img class="print-img" src="machine-wilds/film_highlights.jpg" alt="machine-wilds 장면">
+          <span class="cap">Machine Wilds 45초 발췌, 무음. 영상 생성 모델이 아니라 엔진이 모든 프레임을 그림. 클릭하면 브라우저에서 직접 걸어 볼 수 있음</span>
         </a>
       </div>
       <ul class="bul">
-        <li><b>구현: 디퍼드 렌더러</b>: 세 단계로 키운 엔진. living-realm(외부 에셋 없이 HTML 한 파일, 모두 로드 시 생성)에서 렌더러를 만들고, scanned-realm에서 실사 스캔을 받아들이고, machine-wilds에서 지형 기복 · 안개 · 기계를 더함. 한 프레임은 G-buffer(RGBA8 3장), 3단 계단식 그림자, 반해상도 AO, 그림자를 따라 진행하는 볼류메트릭 안개, 화면 공간 간접광, 조명 한 패스, 물 · 파티클, 시간적 업샘플링, 블룸 · 노출 적응 · AgX 톤매핑 순. 하루의 시각과 날씨(맑음 · 비 · 눈 · 안개 · 연무)는 유니폼 몇 개로 바뀜</li>
-        <li><b>구현: 실사 스캔 파이프라인</b>: Poly Haven CC0 스캔(표면 · 모델 · 잎 아틀라스)을 세계마다 목록으로 받아 머티리얼 레이어로 다시 구워, 비 · 웅덩이 · 이끼 · 눈을 모든 스캔이 같은 식으로 받게 함. 모델은 인스턴싱하고 로드 시 meshoptimizer로 LOD를 만들어 삼각형이 화면에서 약 2픽셀 폭이 되는 단계를 고름. 스캔은 저장소에 넣지 않고 페이지가 Poly Haven에서 바로 읽으며, 걷기는 다운로드를 기다리지 않음</li>
-        <li><b>구현: 기계를 코드로 조립한 기구</b>: 다리는 평면 관절 사슬을 닫힌 식 IK로 풀고, 구동 관절마다 유압 실린더 고정점을 가동 범위 전체에서 피스톤이 15% 이상 남도록 탐색. 기계 한 대 최대 103개 뼈를 float 텍스처로 GPU 스키닝, 3단 LOD(예: 127k / 36k / 13k 삼각형)</li>
-        <li><b>구현: 걸음은 시간의 순수 함수</b>: 기계 자세를 세계 시각 t만으로 계산(프레임 간 상태 없음). 발은 지형의 실제 높이 · 경사에 디디고 디딘 발은 월드에 고정, 몸통 높이 · 기울기는 디딘 발에서 계산. 플레이어의 2족 기계만 입력을 따르는 상태 기반 보행(체공 구간이 있는 달리기, 다리 도달 거리로 골반 높이 제한)</li>
-        <li><b>구현: 렌더 전 자동 검사</b>: 같은 걸음 코드를 브라우저 없이 Node에서 돌려 기계마다 한 바퀴를 <span class="metric">한계값 27개</span>(디딘 발 미끄러짐 4 mm, 피스톤 15%, 결정성 1e-9, 큰 동작의 예비 · 회복 등)로 판정하고 시험 코스(경사로 · 턱 · 옆경사 · 도랑 · 둔덕)도 통과시킴. 실패하면 한계값이 아니라 기계의 숫자나 길을 고침</li>
-        <li><b>한계</b>: 개발 환경에 GPU가 없어 실제 GPU의 프레임 속도는 측정하지 못했고, 대신 드로우콜 · 삼각형 · 패스 수 예산(medium 기준 한 화면 580콜 · 4.2 M 삼각형)을 자동 검사로 관리. 기계 등불은 자기 그림자가 없어 빛기둥이 나무 뒤로 새고, 한 화면 동적 조명은 12개까지, 카메라가 빛 원뿔 안에 들어가면 경계가 각지게 보임(영상은 카메라 배치로 피함). 기계는 정해진 길을 도는 결정적 시뮬레이션이라 서로를 실시간으로 피하지 않고 길 간격을 오프라인 검사로 보장</li>
-        <li><b>최적화: 실시간 프레임</b>: 재질을 텍스처 배열 2개로 묶어 집 한 채(돌 · 회벽 · 목재 · 기와 · 유리 · 철)를 <span class="metric">드로우콜 1개</span>로 그림. 그림자 단계는 0단 매 프레임, 1단 2프레임, 2단 4프레임마다 갱신해 프레임당 약 1.75회. 내부 해상도를 캔버스의 40–100 %로 두고 시간적 업샘플링으로 되살리며, 거버너가 초당 두 번 프레임 속도를 보고 0.1씩 조절. 바람 · 비 · 눈 · 새 같은 파티클은 버텍스 셰이더 안의 시간 함수라 CPU 계산과 버퍼 업로드가 0. 하늘 산란은 해나 대기가 바뀔 때만 256 × 128 표로 다시 계산. 스캔 전부를 합쳐 한 화면 0.1–0.3 M 삼각형</li>
-        <li><b>최적화: 휴대폰 화질</b>: "휴대폰에서 첫 화면부터 초점이 나간 듯 흐리다"는 피드백을 휴대폰 화면 크기 그대로 재현해 원인 세 가지를 찾음: 1170 px 화면을 230–350 px로 그림, 업샘플링이 프레임을 같은 비중으로 섞어 멈춰 있어도 선명해지지 않음, 텍스처를 작은 프레임 기준 밉으로 읽음. CSS 픽셀당 2픽셀 · 30 fps 목표, 샘플이 떨어진 거리로 가중, Catmull-Rom 히스토리, log2(배율) 밉 바이어스로 고침</li>
-        <li><b>최적화: GPU 없는 렌더</b>: 클라우드 컨테이너(CPU 렌더)에서 영상 3,857프레임을 그려야 해서 품질 항목을 하나씩 바꿔 측정. 해상도를 줄여도 프레임 시간이 거의 그대로(8.7초 → 7.7초)라 픽셀이 아니라 그림자 지도가 비용의 절반임을 규명, 2048 → 1024로 프레임당 <span class="metric">8.7초 → 4.1초</span>(화질 차이 없음). 2개 프로세스 병렬 렌더</li>
-        <li><b>결과</b>: 19대 전부 한계값 통과(디딘 발 미끄러짐 실측 <span class="metric">0.00 mm</span>), 2분 47초 영화를 컨테이너 재시작 두 번을 겪고도 이어서 완성(프레임이 t의 함수라 어느 프레임부터든 재개). 같은 컷을 페이지가 실시간 재생(?film=1)하고, 라이브 데모는 스캔 101 MB를 걷는 동안 받아오며 오류 0. 엔진은 커밋 이력째 단독 레포로 분리</li>
-        <li><b>AI 활용: 역할 분담</b>: 엔진 · 기계 · 영화 · 사이트까지 Claude Code 에이전트로 만듦. 무엇을 만들지, 어느 수준이면 되는지, 결과를 받아들일지는 직접 정하고 코드 작성 · 렌더 · 측정은 에이전트에게 맡김. "영상이 뿌옇다", "휴대폰에서 흐리다" 같은 눈으로 본 판단을 에이전트가 재현하고 측정할 수 있는 문제로 바꿔 원인을 찾게 함(그림자 지도 비용, 휴대폰 해상도 세 가지 원인이 이렇게 나옴)</li>
-        <li><b>AI 활용: 에이전트가 스스로 검증하게 한 장치</b>: GPU 없는 컨테이너에서도 에이전트가 결과를 확인할 수 있게 판정을 먼저 코드로 둠: Node 걸음 검사(한계값 27개), 렌더 검사(check OK), 드로우콜 · 삼각형 예산, 사방에서 돌려 본 캐스트 시트. "한계값을 느슨하게 하지 말고 기계의 숫자를 고칠 것", "이번 실행이 쓴 로그로만 판정할 것"을 CLAUDE.md에 규칙으로 두어 검사를 우회하지 못하게 함. 변경은 모두 브랜치와 PR로 올리고 머지는 사람이 함</li>
-        <li><b>AI 활용: 재사용과 누적</b>: 결과물을 Claude Code 스킬(SKILL.md, 엔진, 검사 도구, 참고 노트)로 묶어, 주제 한 줄을 주면 에이전트가 새 장소와 새 기계를 설계하고 같은 검사를 통과시켜 세계를 만듦. 겪은 실패와 고친 방법을 LESSONS 노트(61항목)로 남겨 다음 세션의 에이전트가 같은 실수를 반복하지 않게 함. 영상은 생성 모델이 아니라 엔진이 프레임마다 그림</li>
+        <li><b>엔진부터 AI 에이전트로 제작</b>: 무엇을 만들지와 통과 기준, 결과 수용은 직접 정하고 엔진·기계·영상의 코드 작성과 렌더·측정은 Claude Code 에이전트가 담당. 영상 생성 AI는 쓰지 않고, 제작 과정은 스킬로 정리해 재사용</li>
+        <li><b>디퍼드 렌더러</b>: PC는 WebGPU, 휴대폰은 WebGL 2로 같은 세계를 그림. 실사 스캔(Poly Haven CC0)으로 만든 지형에 하루의 시각과 날씨, 안개·그림자·간접광 처리</li>
+        <li><b>걸음은 시간의 순수 함수</b>: 정해진 길을 도는 기계의 자세를 세계 시각만으로 계산해 어느 프레임이든 다시 계산 가능. 발은 지형의 실제 높이·경사에 디디고 디딘 발의 미끄러짐은 실측 <span class="metric">0.00 mm</span></li>
+        <li><b>렌더 전 자동 검사</b>: 같은 걸음 코드를 브라우저 없이 Node에서 돌려 기계마다 <span class="metric">한계값 27개</span>로 판정. 통과하지 못하면 한계값이 아니라 기계를 고침</li>
       </ul>
     </div>
 
@@ -1169,7 +1274,7 @@
       <div class="job-sub"><span class="stack">Godot · C#</span></div>
       <div class="shots shots--one">
         <a href="hellfarm/battle_100m.mp4" target="_blank" rel="noopener">
-          <video src="hellfarm/battle_100m.mp4" poster="hellfarm/battle_100m.jpg" autoplay loop muted playsinline controls></video>
+          <video src="hellfarm/battle_100m.mp4" poster="hellfarm/battle_100m.jpg" preload="none" loop muted playsinline controls></video>
           <img class="print-img" src="hellfarm/battle_100m.jpg" alt="Hellfarm 1억 마리 전투 캡처">
           <span class="cap">1억 마리 안에서 만렙 스킬 6종이 구멍을 뚫으며 5초에 208만 마리 처치. HUD의 <code>obj 99,549,966</code>이 실측값 (i5-9600K 6코어 · 봇 셀프플레이 인게임 녹화)</span>
         </a>
@@ -1258,7 +1363,7 @@
         <div class="skillgroup">
           <div class="lbl">AI 개발 · 인프라</div>
           <div class="chips">
-            <span class="chip">Claude · Agent SDK</span><span class="chip">MCP (자체 구현)</span><span class="chip">로컬 LLM (llama.cpp)</span>
+            <span class="chip">Claude · Agent SDK</span><span class="chip">Claude Code 스킬 제작</span><span class="chip">MCP (자체 구현)</span><span class="chip">로컬 LLM (llama.cpp)</span>
             <span class="chip">Perforce</span><span class="chip">Jenkins</span><span class="chip">.NET Aspire</span>
           </div>
         </div>
@@ -1302,6 +1407,7 @@
       <li><span class="k">난제 해결·성능 최적화</span>: 프로파일링으로 CPU/메모리/네트워크/DB 병목 제거, 동접·처리량 수 배 향상 (한 필드 2,000 vs 2,000 전투, 클라이언트 위임 분산 시뮬레이션·오너십 마이그레이션, 채널 없는 대규모 서비스, 동접 4배)</li>
       <li><span class="k">풀스택 커버</span>: 서버 / 클라이언트 / DB / 웹 / 툴 / 개발 인프라·CI</li>
       <li><span class="k">AI 개발 생산성</span>: MCP 자체 구현, AI 테스트/코드리뷰 에이전트, 로컬 LLM 코딩 스택 도입 주도</li>
+      <li><span class="k">AI 에이전트로 기획부터 완성까지</span>: 목표와 검사 기준을 정하고 코드 작성·실행·측정은 에이전트에 맡겨 3D 세계와 단편 영상을 완성 (영상 생성 AI가 아니라 코드로 제작)</li>
     </ul>
 
     <h2>경력</h2>
@@ -1379,21 +1485,40 @@
       <li>영상 파일이 아니라 코드로 그리는 웹 페이지: 모든 프레임이 시간의 순수 함수라 브라우저에서 바로 재생·탐색되고, 같은 페이지를 헤드리스 렌더링으로 MP4로 굽는다</li>
       <li>MMO 서버·네트워크 12개 주제(서버 틱, 보스 렉, TCP 재전송, Nagle, 러버밴딩 등)를 주제마다 영상·설명·용어집 세트와 모바일 세로 영상으로 제작, 전문가 관점 검수 단계 포함</li>
       <li>설명 방식 7가지(분해해 들어가기, 흐름을 빛으로, 실물 늘어놓기, 게임 화면 재현, 직접 조작, 바닥부터 쌓기, 그려 가며 설명)를 3D(WebGL)로 실험하고 주제마다 맞는 방식을 골라 적용</li>
-      <li>제작 과정을 Claude Code 스킬(motion-skills 레포의 tech-motion-explainer)로 만들어 같은 형식·품질로 반복 제작. 이 이력서의 모션 그래픽 페이지도 같은 방식으로 제작</li>
+      <li>제작 과정을 Claude Code 스킬로 만들어 같은 형식·품질로 반복 제작. 이 이력서의 모션 그래픽 페이지도 같은 방식으로 제작</li>
     </ul>
 
-    <div class="exp">machine-wilds: AI(Claude Code)로 만든 디퍼드 WebGL 2 엔진으로 실사 스캔 세계와 그 지형을 걷는 거대 보행 기계를 만드는 Claude Code 스킬 <span class="m">· 공개 · <a href="https://jungrok5.github.io/machine-wilds/" target="_blank" rel="noopener">jungrok5.github.io/machine-wilds</a></span></div>
-    <div class="tech">기술: WebGL 2, GLSL, three.js, JavaScript, Node, Playwright, ffmpeg, Claude Code</div>
+    <div class="exp">skills: AI 에이전트와 코드로 만든 영상·3D·인터랙티브 작품을 모은 웹사이트 <span class="m">· 라이브 · <a href="https://skills.num2323.com/" target="_blank" rel="noopener">skills.num2323.com</a></span></div>
+    <div class="tech">기술: Claude Code 스킬, Python, Blender, three.js(WebGL·WebGPU), Canvas, ffmpeg</div>
     <ul>
-      <li>구현: 디퍼드 렌더러: 세 단계로 키운 엔진. living-realm(외부 에셋 없이 HTML 한 파일, 모두 로드 시 생성)에서 렌더러를 만들고, scanned-realm에서 실사 스캔을 받아들이고, machine-wilds에서 지형 기복 · 안개 · 기계를 더함. 한 프레임은 G-buffer(RGBA8 3장), 3단 계단식 그림자, 반해상도 AO, 그림자를 따라 진행하는 볼류메트릭 안개, 화면 공간 간접광, 조명 한 패스, 물 · 파티클, 시간적 업샘플링, 블룸 · 노출 적응 · AgX 톤매핑 순. 하루의 시각과 날씨(맑음 · 비 · 눈 · 안개 · 연무)는 유니폼 몇 개로 바뀜</li>
-      <li>구현: 실사 스캔 파이프라인: Poly Haven CC0 스캔(표면 · 모델 · 잎 아틀라스)을 세계마다 목록으로 받아 머티리얼 레이어로 다시 구워, 비 · 웅덩이 · 이끼 · 눈을 모든 스캔이 같은 식으로 받게 함. 모델은 인스턴싱하고 로드 시 meshoptimizer로 LOD를 만들어 삼각형이 화면에서 약 2픽셀 폭이 되는 단계를 고름. 스캔은 저장소에 넣지 않고 페이지가 Poly Haven에서 바로 읽으며, 걷기는 다운로드를 기다리지 않음</li>
-      <li>구현: 걸음은 시간의 순수 함수: 기계 자세를 세계 시각 t만으로 계산(프레임 간 상태 없음). 발은 지형의 실제 높이 · 경사에 디디고 디딘 발은 월드에 고정, 몸통 높이 · 기울기는 디딘 발에서 계산. 플레이어의 2족 기계만 입력을 따르는 상태 기반 보행(체공 구간이 있는 달리기, 다리 도달 거리로 골반 높이 제한)</li>
-      <li>구현: 렌더 전 자동 검사: 같은 걸음 코드를 브라우저 없이 Node에서 돌려 기계마다 한 바퀴를 한계값 27개(디딘 발 미끄러짐 4 mm, 피스톤 15%, 결정성 1e-9, 큰 동작의 예비 · 회복 등)로 판정하고 시험 코스(경사로 · 턱 · 옆경사 · 도랑 · 둔덕)도 통과시킴. 실패하면 한계값이 아니라 기계의 숫자나 길을 고침</li>
-      <li>최적화: 실시간 프레임: 재질을 텍스처 배열 2개로 묶어 집 한 채(돌 · 회벽 · 목재 · 기와 · 유리 · 철)를 드로우콜 1개로 그림. 그림자 단계는 0단 매 프레임, 1단 2프레임, 2단 4프레임마다 갱신해 프레임당 약 1.75회. 내부 해상도를 캔버스의 40–100 %로 두고 시간적 업샘플링으로 되살리며, 거버너가 초당 두 번 프레임 속도를 보고 0.1씩 조절. 바람 · 비 · 눈 · 새 같은 파티클은 버텍스 셰이더 안의 시간 함수라 CPU 계산과 버퍼 업로드가 0. 하늘 산란은 해나 대기가 바뀔 때만 256 × 128 표로 다시 계산. 스캔 전부를 합쳐 한 화면 0.1–0.3 M 삼각형</li>
-      <li>최적화: GPU 없는 렌더: 클라우드 컨테이너(CPU 렌더)에서 영상 3,857프레임을 그려야 해서 품질 항목을 하나씩 바꿔 측정. 해상도를 줄여도 프레임 시간이 거의 그대로(8.7초 → 7.7초)라 픽셀이 아니라 그림자 지도가 비용의 절반임을 규명, 2048 → 1024로 프레임당 8.7초 → 4.1초(화질 차이 없음). 2개 프로세스 병렬 렌더</li>
-      <li>결과: 19대 전부 한계값 통과(디딘 발 미끄러짐 실측 0.00 mm), 2분 47초 영화를 컨테이너 재시작 두 번을 겪고도 이어서 완성(프레임이 t의 함수라 어느 프레임부터든 재개). 같은 컷을 페이지가 실시간 재생(?film=1)하고, 라이브 데모는 스캔 101 MB를 걷는 동안 받아오며 오류 0. 엔진은 커밋 이력째 단독 레포로 분리</li>
-      <li>AI 활용: 역할 분담: 엔진 · 기계 · 영화 · 사이트까지 Claude Code 에이전트로 만듦. 무엇을 만들지, 어느 수준이면 되는지, 결과를 받아들일지는 직접 정하고 코드 작성 · 렌더 · 측정은 에이전트에게 맡김. "영상이 뿌옇다", "휴대폰에서 흐리다" 같은 눈으로 본 판단을 에이전트가 재현하고 측정할 수 있는 문제로 바꿔 원인을 찾게 함(그림자 지도 비용, 휴대폰 해상도 세 가지 원인이 이렇게 나옴)</li>
-      <li>AI 활용: 에이전트가 스스로 검증하게 한 장치: GPU 없는 컨테이너에서도 에이전트가 결과를 확인할 수 있게 판정을 먼저 코드로 둠: Node 걸음 검사(한계값 27개), 렌더 검사(check OK), 드로우콜 · 삼각형 예산, 사방에서 돌려 본 캐스트 시트. "한계값을 느슨하게 하지 말고 기계의 숫자를 고칠 것", "이번 실행이 쓴 로그로만 판정할 것"을 CLAUDE.md에 규칙으로 두어 검사를 우회하지 못하게 함. 변경은 모두 브랜치와 PR로 올리고 머지는 사람이 함</li>
+      <li>영상 생성 AI가 아니라 코드로 제작: Claude Code 에이전트가 짠 코드로 장면과 움직임, 물리를 계산해 프레임을 렌더. 한 장면, 한 동작만 골라 고치고 다시 계산할 수 있음</li>
+      <li>사람은 기준을, 에이전트는 구현을: 무엇을 만들지와 통과 기준을 정하면 에이전트가 코드 작성·렌더·측정을 반복. 결과는 수치 검사와 프레임 단위 검수로 판정</li>
+      <li>만든 방법을 스킬로 축적: 화풍마다 제작 순서와 검사 기준, 겪은 실패와 해결법을 Claude Code 스킬로 남겨 다음 작품에 재사용</li>
+    </ul>
+
+    <div class="exp">WARLORD: 전투를 앞둔 장군이 병사들에게 말하는 35초 단편 <span class="m">· <a href="https://skills.num2323.com/works/digital-actor/" target="_blank" rel="noopener">skills.num2323.com/works/digital-actor</a></span></div>
+    <div class="tech">기술: Python, Blender(Cycles), Varco 3D, ElevenLabs, Claude Code</div>
+    <ul>
+      <li>생성은 재료까지만: 인물 모델과 기본 동작은 Varco 3D, 목소리와 소리는 ElevenLabs로 생성하고, 표정·카메라·조명·물리는 Claude Code로 짠 코드로 계산해 Blender로 렌더. 영상 생성 AI는 쓰지 않음</li>
+      <li>닿는 순간을 물리로 계산: 칼자루를 쥔 손가락은 접촉을 계산해 맞추고, 망토·모피·머리카락·수염은 키 애니메이션 대신 XPBD 솔버로 시뮬레이션</li>
+      <li>말하는 얼굴과 자동 검사: 표정 53개를 가진 얼굴의 입술을 대사의 발음 시점에 맞추고, 관절 한계·발 미끄러짐·천 관통을 수치로 검사한 뒤 렌더</li>
+    </ul>
+
+    <div class="exp">A Light Touch: 등불 축제의 밤, 빛나는 홀씨 하나가 손끝에 내려앉는 27초 단편 <span class="m">· <a href="https://skills.num2323.com/works/soft-touch-film/" target="_blank" rel="noopener">skills.num2323.com/works/soft-touch-film</a></span></div>
+    <div class="tech">기술: Python, Blender(Cycles), Varco 3D, ElevenLabs, Claude Code</div>
+    <ul>
+      <li>움직임을 물리로 계산: 손가락·망토·볼살과 머리카락 42,000가닥을 키 애니메이션 대신 전용 솔버로 계산해 Blender로 렌더. 영상 생성 AI는 쓰지 않음</li>
+      <li>어색함을 수치로 바꿔 해결: 머리카락 떨림, 발 미끄러짐, 화면 깜빡임을 재는 검사 코드를 두고 에이전트가 원인을 찾아 고침. 머리카락이 프레임마다 방향을 뒤집는 비율 40~50% → 3~12%</li>
+      <li>생성은 재료까지만: 인물과 배경 그림은 Varco 3D, 음악과 효과음은 ElevenLabs로 생성하고, 연출·물리·렌더는 Claude Code로 짠 코드로 제작</li>
+    </ul>
+
+    <div class="exp">machine-wilds: 코드로 조립한 거대 보행 기계들 사이를 브라우저에서 걸어 다니는 3D 세계 <span class="m">· 공개 · <a href="https://wilds.num2323.com/" target="_blank" rel="noopener">wilds.num2323.com</a></span></div>
+    <div class="tech">기술: WebGPU, WebGL 2, GLSL, three.js, Node, Playwright, ffmpeg</div>
+    <ul>
+      <li>엔진부터 AI 에이전트로 제작: 무엇을 만들지와 통과 기준, 결과 수용은 직접 정하고 엔진·기계·영상의 코드 작성과 렌더·측정은 Claude Code 에이전트가 담당. 영상 생성 AI는 쓰지 않고, 제작 과정은 스킬로 정리해 재사용</li>
+      <li>디퍼드 렌더러: PC는 WebGPU, 휴대폰은 WebGL 2로 같은 세계를 그림. 실사 스캔(Poly Haven CC0)으로 만든 지형에 하루의 시각과 날씨, 안개·그림자·간접광 처리</li>
+      <li>걸음은 시간의 순수 함수: 정해진 길을 도는 기계의 자세를 세계 시각만으로 계산해 어느 프레임이든 다시 계산 가능. 발은 지형의 실제 높이·경사에 디디고 디딘 발의 미끄러짐은 실측 0.00 mm</li>
+      <li>렌더 전 자동 검사: 같은 걸음 코드를 브라우저 없이 Node에서 돌려 기계마다 한계값 27개로 판정. 통과하지 못하면 한계값이 아니라 기계를 고침</li>
     </ul>
 
     <div class="exp">AI 협업 개발 템플릿: AI 에이전트와 함께 일하는 팀을 위한 GitHub 협업 템플릿 (여러 AI 도구 · 여러 레포) <span class="m">· 공개 · MIT · <a href="https://github.com/jungrok5/ai-code-collaboration-best-practices" target="_blank" rel="noopener">github.com/jungrok5/ai-code-collaboration-best-practices</a></span></div>
@@ -1445,7 +1570,7 @@
       <li><span class="k">Server / Distributed</span>: Orleans, gRPC/TCP, ASP.NET, Node.js, IOCP, WebSocket</li>
       <li><span class="k">Data</span>: MSSQL(저장프로시저), Redis/Garnet, MongoDB, EntityFramework, Sharding</li>
       <li><span class="k">Client Engine / Nav / Physics</span>: Unreal Engine 3/4/5, Unity3D, Godot Engine, Gamebryo, Recast/Detour, Voxel Navmesh</li>
-      <li><span class="k">AI Development</span>: Claude/Agent SDK, MCP(자체 구현), Local LLM(llama.cpp)</li>
+      <li><span class="k">AI Development</span>: Claude/Agent SDK, Claude Code 스킬 제작, MCP(자체 구현), Local LLM(llama.cpp)</li>
       <li><span class="k">Infrastructure</span>: Perforce, Git, Jenkins, .NET Aspire</li>
     </ul>
 
@@ -1514,6 +1639,7 @@
 <li><strong>난제 해결과 성능 최적화</strong>: MMO 특유의 서버 난제를 풀고 프로파일링으로 CPU·메모리·네트워크·DB 병목을 제거해 동접·처리량을 수 배로 (한 필드 2,000 vs 2,000 대규모 전투, 거대 NPC 전투, 유저가 바꾸는 지형의 실시간 네비메시 재빌드, 캐릭터 충돌 처리, 3D 비행 네비게이션, 클라이언트 위임 분산 시뮬레이션·오너십 마이그레이션, 채널 없는 대규모 동시 서비스, 트릭스터M 동접 2천→8천, DB 부하 개선 등)</li>
 <li>서버부터 <strong>클라이언트·툴·웹·운영툴·개발 인프라·CI</strong>까지 커버하는 폭넓은 실무</li>
 <li>새로운 기술에 거부감 없이 <strong>빠른 습득·적응</strong>, 여러 언어 사용 / 최근 <strong>AI(MCP·에이전트·로컬 LLM)로 팀 개발 생산성 향상</strong>과 <strong>보안·비용·효율 측면의 로컬 LLM 활용</strong>에 관심을 두고 진행</li>
+<li><strong>AI 에이전트로 기획부터 완성까지</strong>: 목표와 검사 기준을 정하고 코드 작성·실행·측정은 에이전트에 맡겨 3D 세계와 단편 영상을 완성 (영상 생성 AI가 아니라 코드로 제작)</li>
 </ol>
 <hr />
 <h2>2. 경력 요약</h2>
@@ -2074,39 +2200,77 @@
 <li><strong>구조</strong>: 영상 파일이 아니라 코드로 그리는 웹 페이지. 모든 프레임이 시간의 순수 함수라 브라우저에서 바로 재생·탐색되고, 같은 페이지를 헤드리스 렌더링으로 MP4로 굽는다.</li>
 <li><strong>주제</strong>: MMO 서버·네트워크 12개 주제(서버 틱, 보스 렉, TCP 재전송, Nagle, 러버밴딩 등). 주제마다 영상·설명·용어집 세트와 모바일 세로 영상으로 제작하고, 전문가 관점 검수 단계를 거친다.</li>
 <li><strong>설명 방식</strong>: 7가지(분해해 들어가기, 흐름을 빛으로, 실물 늘어놓기, 게임 화면 재현, 직접 조작, 바닥부터 쌓기, 그려 가며 설명)를 3D(WebGL)로 실험하고 주제마다 맞는 방식을 골라 적용.</li>
-<li><strong>제작 자동화</strong>: 제작 과정을 Claude Code 스킬(motion-skills 레포의 tech-motion-explainer)로 만들어 같은 형식·품질로 반복 제작. 이 이력서의 모션 그래픽 페이지도 같은 방식으로 제작.</li>
+<li><strong>제작 자동화</strong>: 제작 과정을 Claude Code 스킬로 만들어 같은 형식·품질로 반복 제작. 이 이력서의 모션 그래픽 페이지도 같은 방식으로 제작.</li>
 </ul>
 <hr />
 
-<h3>4-3. machine-wilds: AI(Claude Code)로 만든 디퍼드 WebGL 2 엔진으로 실사 스캔 세계와 그 지형을 걷는 거대 보행 기계를 만드는 Claude Code 스킬</h3>
+<h3>4-3. skills: AI 에이전트와 코드로 만든 영상·3D·인터랙티브 작품을 모은 웹사이트</h3>
+<ul>
+<li><strong>무엇</strong>: AI 에이전트와 코드로 만든 영상·3D·인터랙티브 작품을 모은 웹사이트. 작품을 열면 바로 재생하거나 직접 조작할 수 있다.</li>
+<li><strong>기술</strong>: Claude Code 스킬 · Python · Blender · three.js(WebGL·WebGPU) · Canvas · ffmpeg · <a href="https://skills.num2323.com/" target="_blank" rel="noopener">skills.num2323.com</a> (라이브 · 소스 비공개).</li>
+<li><strong>영상 생성 AI가 아니라 코드로 제작</strong>: Claude Code 에이전트가 짠 코드로 장면과 움직임, 물리를 계산해 프레임을 렌더. 한 장면, 한 동작만 골라 고치고 다시 계산할 수 있음.</li>
+<li><strong>사람은 기준을, 에이전트는 구현을</strong>: 무엇을 만들지와 통과 기준을 정하면 에이전트가 코드 작성·렌더·측정을 반복. 결과는 수치 검사와 프레임 단위 검수로 판정.</li>
+<li><strong>만든 방법을 스킬로 축적</strong>: 화풍마다 제작 순서와 검사 기준, 겪은 실패와 해결법을 Claude Code 스킬로 남겨 다음 작품에 재사용.</li>
+<li><strong>실시간·인터랙티브</strong>: 걸어 다니는 3D 마을(은여울 마을), 직접 조작하는 전투 게임(더 타이드 마켓), MMO 서버 설명 영상 등을 브라우저에서 바로 실행. machine-wilds도 여기서 시작해 단독 레포로 분리.</li>
+</ul>
+<hr />
+
+<h3>4-4. WARLORD: 전투를 앞둔 장군이 병사들에게 말하는 35초 단편</h3>
 <div class="shots shots--one">
-  <a href="https://jungrok5.github.io/machine-wilds/?film=1" target="_blank" rel="noopener">
-    <video src="machine-wilds/film_highlights.mp4" poster="machine-wilds/film_highlights.jpg" autoplay loop muted playsinline controls></video>
-    <img class="print-img" src="machine-wilds/film_highlights.jpg" alt="machine-wilds 영화 「쇠울림 골짜기」 장면">
-    <span class="cap">영화 「쇠울림 골짜기」(2분 47초)에서 10장면 27초 발췌, 무음. 영상 생성 모델이 아니라 엔진이 모든 프레임을 그림(GPU 없는 컨테이너에서 3,857프레임 렌더). 클릭하면 페이지가 같은 영화를 실시간 재생</span>
+  <div>
+    <video src="warlord/warlord.mp4" poster="warlord/warlord.jpg" preload="none" loop muted playsinline controls></video>
+    <img class="print-img" src="warlord/warlord.jpg" alt="WARLORD 장면">
+    <span class="cap">WARLORD 전체 영상. 소리를 켜면 대사가 들림. <a href="https://skills.num2323.com/works/digital-actor/" target="_blank" rel="noopener" style="display:inline">작품 페이지</a></span>
+  </div>
+</div>
+<ul>
+<li><strong>무엇</strong>: 눈 덮인 벌판에서 전투를 앞둔 장군이 병사들에게 말하는 단편. 한 인물의 얼굴과 목소리로 끌고 간다.</li>
+<li><strong>기술</strong>: Python · Blender(Cycles) · Varco 3D · ElevenLabs · Claude Code · <a href="https://skills.num2323.com/works/digital-actor/" target="_blank" rel="noopener">skills.num2323.com/works/digital-actor</a></li>
+<li><strong>생성은 재료까지만</strong>: 인물 모델과 기본 동작은 Varco 3D, 목소리와 소리는 ElevenLabs로 생성하고, 표정·카메라·조명·물리는 Claude Code로 짠 코드로 계산해 Blender로 렌더. 영상 생성 AI는 쓰지 않음.</li>
+<li><strong>닿는 순간을 물리로 계산</strong>: 칼자루를 쥔 손가락은 접촉을 계산해 맞추고, 망토·모피·머리카락·수염은 키 애니메이션 대신 XPBD 솔버로 시뮬레이션.</li>
+<li><strong>말하는 얼굴과 자동 검사</strong>: 표정 53개를 가진 얼굴의 입술을 대사의 발음 시점에 맞추고, 관절 한계·발 미끄러짐·천 관통을 수치로 검사한 뒤 렌더.</li>
+<li><strong>재사용</strong>: 제작 과정을 Claude Code 스킬로 정리. 같은 방식으로 나이와 체형, 목소리가 다른 등대지기 단편도 제작.</li>
+</ul>
+<hr />
+
+<h3>4-5. A Light Touch: 등불 축제의 밤, 빛나는 홀씨 하나가 손끝에 내려앉는 27초 단편</h3>
+<div class="shots shots--one">
+  <div>
+    <video src="light-touch/light-touch.mp4" poster="light-touch/light-touch.jpg" preload="none" loop muted playsinline controls></video>
+    <img class="print-img" src="light-touch/light-touch.jpg" alt="A Light Touch 장면">
+    <span class="cap">A Light Touch 전체 영상. 소리를 켜면 음악이 들림. <a href="https://skills.num2323.com/works/soft-touch-film/" target="_blank" rel="noopener" style="display:inline">작품 페이지</a></span>
+  </div>
+</div>
+<ul>
+<li><strong>무엇</strong>: 등불 축제의 밤, 빛나는 홀씨를 만난 아이를 그린 여섯 장면짜리 단편.</li>
+<li><strong>기술</strong>: Python · Blender(Cycles) · Varco 3D · ElevenLabs · Claude Code · <a href="https://skills.num2323.com/works/soft-touch-film/" target="_blank" rel="noopener">skills.num2323.com/works/soft-touch-film</a></li>
+<li><strong>움직임을 물리로 계산</strong>: 손가락·망토·볼살과 머리카락 42,000가닥을 키 애니메이션 대신 전용 솔버로 계산해 Blender로 렌더. 영상 생성 AI는 쓰지 않음.</li>
+<li><strong>어색함을 수치로 바꿔 해결</strong>: 머리카락 떨림, 발 미끄러짐, 화면 깜빡임을 재는 검사 코드를 두고 에이전트가 원인을 찾아 고침. 머리카락이 프레임마다 방향을 뒤집는 비율 40~50% → 3~12%.</li>
+<li><strong>생성은 재료까지만</strong>: 인물과 배경 그림은 Varco 3D, 음악과 효과음은 ElevenLabs로 생성하고, 연출·물리·렌더는 Claude Code로 짠 코드로 제작.</li>
+<li><strong>솔버</strong>: 망토는 XPBD, 볼살은 neo-Hookean 사면체 격자, 머리카락은 가이드 460가닥을 시뮬레이션해 42,000가닥으로 확장.</li>
+</ul>
+<hr />
+
+<h3>4-6. machine-wilds: 코드로 조립한 거대 보행 기계들 사이를 브라우저에서 걸어 다니는 3D 세계</h3>
+<div class="shots shots--one">
+  <a href="https://wilds.num2323.com/" target="_blank" rel="noopener">
+    <video src="machine-wilds/film_highlights.mp4" poster="machine-wilds/film_highlights.jpg" preload="none" loop muted playsinline controls></video>
+    <img class="print-img" src="machine-wilds/film_highlights.jpg" alt="machine-wilds 장면">
+    <span class="cap">Machine Wilds 45초 발췌, 무음. 영상 생성 모델이 아니라 엔진이 모든 프레임을 그림. 클릭하면 브라우저에서 직접 걸어 볼 수 있음</span>
   </a>
 </div>
 <ul>
-<li><strong>무엇</strong>: 장소 하나를 주면 지형과 폐허, 그곳을 다니는 보행 기계를 새로 설계해 브라우저에서 걸을 수 있는 세계로 만드는 Claude Code 스킬과 그 엔진. 엔진은 motion-skills 레포의 <a href="https://github.com/jungrok5/motion-skills/tree/main/living-realm" target="_blank" rel="noopener">living-realm</a>(외부 에셋 없는 한 파일 세계)에서 시작해 <a href="https://github.com/jungrok5/motion-skills/tree/main/scanned-realm" target="_blank" rel="noopener">scanned-realm</a>(실사 스캔)을 거쳐 왔고, 커밋 이력과 함께 단독 레포로 분리.</li>
-<li><strong>기술</strong>: WebGL 2 · GLSL · three.js · JavaScript · Node · Playwright · ffmpeg · Claude Code · <a href="https://jungrok5.github.io/machine-wilds/" target="_blank" rel="noopener">jungrok5.github.io/machine-wilds</a> · <a href="https://github.com/jungrok5/machine-wilds" target="_blank" rel="noopener">github.com/jungrok5/machine-wilds</a> (공개 · 코드 PolyForm Noncommercial · 영상 무단 사용 금지)</li>
-<li><strong>구현: 디퍼드 렌더러</strong>: 세 단계로 키운 엔진. living-realm(외부 에셋 없이 HTML 한 파일, 모두 로드 시 생성)에서 렌더러를 만들고, scanned-realm에서 실사 스캔을 받아들이고, machine-wilds에서 지형 기복 · 안개 · 기계를 더함. 한 프레임은 G-buffer(RGBA8 3장), 3단 계단식 그림자, 반해상도 AO, 그림자를 따라 진행하는 볼류메트릭 안개, 화면 공간 간접광, 조명 한 패스, 물 · 파티클, 시간적 업샘플링, 블룸 · 노출 적응 · AgX 톤매핑 순. 하루의 시각과 날씨(맑음 · 비 · 눈 · 안개 · 연무)는 유니폼 몇 개로 바뀜.</li>
-<li><strong>구현: 실사 스캔 파이프라인</strong>: Poly Haven CC0 스캔(표면 · 모델 · 잎 아틀라스)을 세계마다 목록으로 받아 머티리얼 레이어로 다시 구워, 비 · 웅덩이 · 이끼 · 눈을 모든 스캔이 같은 식으로 받게 함. 모델은 인스턴싱하고 로드 시 meshoptimizer로 LOD를 만들어 삼각형이 화면에서 약 2픽셀 폭이 되는 단계를 고름. 스캔은 저장소에 넣지 않고 페이지가 Poly Haven에서 바로 읽으며, 걷기는 다운로드를 기다리지 않음.</li>
-<li><strong>구현: 기계를 코드로 조립한 기구</strong>: 다리는 평면 관절 사슬을 닫힌 식 IK로 풀고, 구동 관절마다 유압 실린더 고정점을 가동 범위 전체에서 피스톤이 15% 이상 남도록 탐색. 기계 한 대 최대 103개 뼈를 float 텍스처로 GPU 스키닝, 3단 LOD(예: 127k / 36k / 13k 삼각형).</li>
-<li><strong>구현: 걸음은 시간의 순수 함수</strong>: 기계 자세를 세계 시각 t만으로 계산(프레임 간 상태 없음). 발은 지형의 실제 높이 · 경사에 디디고 디딘 발은 월드에 고정, 몸통 높이 · 기울기는 디딘 발에서 계산. 플레이어의 2족 기계만 입력을 따르는 상태 기반 보행(체공 구간이 있는 달리기, 다리 도달 거리로 골반 높이 제한).</li>
-<li><strong>구현: 렌더 전 자동 검사</strong>: 같은 걸음 코드를 브라우저 없이 Node에서 돌려 기계마다 한 바퀴를 한계값 27개(디딘 발 미끄러짐 4 mm, 피스톤 15%, 결정성 1e-9, 큰 동작의 예비 · 회복 등)로 판정하고 시험 코스(경사로 · 턱 · 옆경사 · 도랑 · 둔덕)도 통과시킴. 실패하면 한계값이 아니라 기계의 숫자나 길을 고침.</li>
-<li><strong>한계</strong>: 개발 환경에 GPU가 없어 실제 GPU의 프레임 속도는 측정하지 못했고, 대신 드로우콜 · 삼각형 · 패스 수 예산(medium 기준 한 화면 580콜 · 4.2 M 삼각형)을 자동 검사로 관리. 기계 등불은 자기 그림자가 없어 빛기둥이 나무 뒤로 새고, 한 화면 동적 조명은 12개까지, 카메라가 빛 원뿔 안에 들어가면 경계가 각지게 보임(영상은 카메라 배치로 피함). 기계는 정해진 길을 도는 결정적 시뮬레이션이라 서로를 실시간으로 피하지 않고 길 간격을 오프라인 검사로 보장.</li>
-<li><strong>최적화: 실시간 프레임</strong>: 재질을 텍스처 배열 2개로 묶어 집 한 채(돌 · 회벽 · 목재 · 기와 · 유리 · 철)를 드로우콜 1개로 그림. 그림자 단계는 0단 매 프레임, 1단 2프레임, 2단 4프레임마다 갱신해 프레임당 약 1.75회. 내부 해상도를 캔버스의 40–100 %로 두고 시간적 업샘플링으로 되살리며, 거버너가 초당 두 번 프레임 속도를 보고 0.1씩 조절. 바람 · 비 · 눈 · 새 같은 파티클은 버텍스 셰이더 안의 시간 함수라 CPU 계산과 버퍼 업로드가 0. 하늘 산란은 해나 대기가 바뀔 때만 256 × 128 표로 다시 계산. 스캔 전부를 합쳐 한 화면 0.1–0.3 M 삼각형.</li>
-<li><strong>최적화: 휴대폰 화질</strong>: "휴대폰에서 첫 화면부터 초점이 나간 듯 흐리다"는 피드백을 휴대폰 화면 크기 그대로 재현해 원인 세 가지를 찾음: 1170 px 화면을 230–350 px로 그림, 업샘플링이 프레임을 같은 비중으로 섞어 멈춰 있어도 선명해지지 않음, 텍스처를 작은 프레임 기준 밉으로 읽음. CSS 픽셀당 2픽셀 · 30 fps 목표, 샘플이 떨어진 거리로 가중, Catmull-Rom 히스토리, log2(배율) 밉 바이어스로 고침.</li>
-<li><strong>최적화: GPU 없는 렌더</strong>: 클라우드 컨테이너(CPU 렌더)에서 영상 3,857프레임을 그려야 해서 품질 항목을 하나씩 바꿔 측정. 해상도를 줄여도 프레임 시간이 거의 그대로(8.7초 → 7.7초)라 픽셀이 아니라 그림자 지도가 비용의 절반임을 규명, 2048 → 1024로 프레임당 8.7초 → 4.1초(화질 차이 없음). 2개 프로세스 병렬 렌더.</li>
-<li><strong>결과</strong>: 19대 전부 한계값 통과(디딘 발 미끄러짐 실측 0.00 mm), 2분 47초 영화를 컨테이너 재시작 두 번을 겪고도 이어서 완성(프레임이 t의 함수라 어느 프레임부터든 재개). 같은 컷을 페이지가 실시간 재생(?film=1)하고, 라이브 데모는 스캔 101 MB를 걷는 동안 받아오며 오류 0. 엔진은 커밋 이력째 단독 레포로 분리.</li>
-<li><strong>AI 활용: 역할 분담</strong>: 엔진 · 기계 · 영화 · 사이트까지 Claude Code 에이전트로 만듦. 무엇을 만들지, 어느 수준이면 되는지, 결과를 받아들일지는 직접 정하고 코드 작성 · 렌더 · 측정은 에이전트에게 맡김. "영상이 뿌옇다", "휴대폰에서 흐리다" 같은 눈으로 본 판단을 에이전트가 재현하고 측정할 수 있는 문제로 바꿔 원인을 찾게 함(그림자 지도 비용, 휴대폰 해상도 세 가지 원인이 이렇게 나옴).</li>
-<li><strong>AI 활용: 에이전트가 스스로 검증하게 한 장치</strong>: GPU 없는 컨테이너에서도 에이전트가 결과를 확인할 수 있게 판정을 먼저 코드로 둠: Node 걸음 검사(한계값 27개), 렌더 검사(check OK), 드로우콜 · 삼각형 예산, 사방에서 돌려 본 캐스트 시트. "한계값을 느슨하게 하지 말고 기계의 숫자를 고칠 것", "이번 실행이 쓴 로그로만 판정할 것"을 CLAUDE.md에 규칙으로 두어 검사를 우회하지 못하게 함. 변경은 모두 브랜치와 PR로 올리고 머지는 사람이 함.</li>
-<li><strong>AI 활용: 재사용과 누적</strong>: 결과물을 Claude Code 스킬(SKILL.md, 엔진, 검사 도구, 참고 노트)로 묶어, 주제 한 줄을 주면 에이전트가 새 장소와 새 기계를 설계하고 같은 검사를 통과시켜 세계를 만듦. 겪은 실패와 고친 방법을 LESSONS 노트(61항목)로 남겨 다음 세션의 에이전트가 같은 실수를 반복하지 않게 함. 영상은 생성 모델이 아니라 엔진이 프레임마다 그림.</li>
-<li><strong>예제</strong>: 예제 「쇠울림 골짜기」: 640 m 골짜기에 기계 8종 19대(키 73 m · 5,200 t 중계소 포함), 플레이어의 2족 보행 기계와 1인칭 · 3인칭 · 탑뷰 카메라.</li>
+<li><strong>무엇</strong>: 거대 보행 기계들이 돌아다니는 폐허가 된 골짜기를 브라우저에서 걸어 다니는 3D 세계와, 그 세계를 만드는 엔진·Claude Code 스킬.</li>
+<li><strong>기술</strong>: WebGPU · WebGL 2 · GLSL · three.js · Node · Playwright · ffmpeg · <a href="https://wilds.num2323.com/" target="_blank" rel="noopener">wilds.num2323.com</a> · <a href="https://github.com/jungrok5/machine-wilds" target="_blank" rel="noopener">github.com/jungrok5/machine-wilds</a> (공개 · 코드 PolyForm Noncommercial · 영상 무단 사용 금지).</li>
+<li><strong>엔진부터 AI 에이전트로 제작</strong>: 무엇을 만들지와 통과 기준, 결과 수용은 직접 정하고 엔진·기계·영상의 코드 작성과 렌더·측정은 Claude Code 에이전트가 담당. 영상 생성 AI는 쓰지 않고, 제작 과정은 스킬로 정리해 재사용.</li>
+<li><strong>렌더러</strong>: three.js 위에 만든 디퍼드 렌더러. PC는 WebGPU, 휴대폰은 WebGL 2로 같은 세계를 그린다. 지형과 바위는 Poly Haven CC0 실사 스캔이고 하루의 시각과 날씨(맑음·비·눈·안개·연무)가 바뀐다.</li>
+<li><strong>걸음</strong>: 정해진 길을 도는 기계의 자세를 세계 시각만으로 계산(프레임 간 상태 없음)해 어느 프레임이든 다시 계산할 수 있다. 발은 지형의 실제 높이·경사에 디디고 디딘 발은 월드에 고정(미끄러짐 실측 0.00 mm). 다리마다 닫힌 식 IK와 유압 실린더까지 코드로 조립.</li>
+<li><strong>렌더 전 자동 검사</strong>: 같은 걸음 코드를 브라우저 없이 Node에서 돌려 기계마다 한계값 27개(미끄러짐, 관절 가동 범위, 결정성 등)로 판정하고 경사로·턱·도랑이 있는 시험 코스도 통과시킨다. 통과하지 못하면 한계값이 아니라 기계를 고친다.</li>
+<li><strong>최적화</strong>: GPU 없는 환경에서 영상을 렌더하려고 품질 항목을 하나씩 바꿔 측정. 그림자 지도가 프레임 시간의 절반임을 찾아 해상도를 반으로 줄여 프레임당 8.7초 → 4.1초(눈에 보이는 차이 없음).</li>
 </ul>
 <hr />
 
-<h3>4-4. AI 협업 개발 템플릿: AI 에이전트와 함께 일하는 팀을 위한 GitHub 협업 템플릿 (여러 AI 도구 · 여러 레포)</h3>
+<h3>4-7. AI 협업 개발 템플릿: AI 에이전트와 함께 일하는 팀을 위한 GitHub 협업 템플릿 (여러 AI 도구 · 여러 레포)</h3>
 <ul>
 <li><strong>무엇</strong>: AI 에이전트와 함께 일하는 팀을 위한 GitHub 협업 템플릿. 여러 AI 도구와 여러 레포를 전제로 한다. 저장소 이름은 ai-code-collaboration-best-practices.</li>
 <li><strong>기술</strong>: GitHub Actions · Claude Code 플러그인(훅·스킬·서브에이전트) · Make · <a href="https://jungrok5.github.io/ai-code-collaboration-best-practices/" target="_blank" rel="noopener">jungrok5.github.io/ai-code-collaboration-best-practices</a> · <a href="https://github.com/jungrok5/ai-code-collaboration-best-practices" target="_blank" rel="noopener">github.com/jungrok5/ai-code-collaboration-best-practices</a> (공개 · MIT)</li>
@@ -2117,10 +2281,10 @@
 </ul>
 <hr />
 
-<h3>4-5. Hellfarm 🔒: 핵앤슬래시 액션 게임 (Windows·Android)</h3>
+<h3>4-8. Hellfarm 🔒: 핵앤슬래시 액션 게임 (Windows·Android)</h3>
 <div class="shots shots--one">
   <a href="hellfarm/battle_100m.mp4" target="_blank" rel="noopener">
-    <video src="hellfarm/battle_100m.mp4" poster="hellfarm/battle_100m.jpg" autoplay loop muted playsinline controls></video>
+    <video src="hellfarm/battle_100m.mp4" poster="hellfarm/battle_100m.jpg" preload="none" loop muted playsinline controls></video>
     <img class="print-img" src="hellfarm/battle_100m.jpg" alt="Hellfarm 1억 마리 전투 캡처">
     <span class="cap">1억 마리 안에서 만렙 스킬 6종이 구멍을 뚫으며 5초에 208만 마리 처치. HUD의 <code>obj 99,549,966</code>이 실측값 (i5-9600K 6코어 · 봇 셀프플레이 인게임 녹화)</span>
   </a>
@@ -2136,7 +2300,7 @@
 <li><strong>그리드 빌드 융합</strong>: 직렬 100만 삽입 루프 대신 병렬 이동 패스 안에서 무락(lock-free) 버킷 푸시(CAS)로 재구축. 마지막 직렬 O(n) 단계를 제거해 다중코어 암달 병목 방지. 버킷 체인 순서의 비결정성은 모든 쿼리가 실좌표 거리검사를 하므로 무해.</li>
 </ul>
 <hr />
-<h3>4-6. ZeroLlama 🔒: 소비자용 GPU에서 로컬 모델로 코딩하려고 만든 에이전틱 코딩 클라이언트 (VS Code 확장)</h3>
+<h3>4-9. ZeroLlama 🔒: 소비자용 GPU에서 로컬 모델로 코딩하려고 만든 에이전틱 코딩 클라이언트 (VS Code 확장)</h3>
 <ul>
 <li><strong>무엇</strong>: 소비자용 GPU(4~24GB)에서 양자화된 로컬 모델로 코딩할 수 있게 만든 에이전틱 코딩 클라이언트. 기존 에이전트/런타임은 클라우드 대형 모델을 전제로 설계돼 이 환경에서 제약이 큰데, 그 격차를 아래 레이어로 메웠다.</li>
 <li><strong>기술</strong>: TypeScript · llama.cpp · 🔒 비공개 (pre-alpha) · <code>src/zerollama/</code> 아래 35개 모듈 <strong>27,515 LOC(테스트 제외)</strong> 서브시스템</li>
@@ -2152,7 +2316,7 @@
 <li><strong>리서치</strong>: 소비자용 GPU에서 로컬 모델 코딩이 어느 수준까지 되는지 리서치.</li>
 </ul>
 <hr />
-<h3>4-7. ondevice-imagen: 온디바이스 이미지 생성 앱</h3>
+<h3>4-10. ondevice-imagen: 온디바이스 이미지 생성 앱</h3>
 <ul>
 <li><strong>무엇</strong>: 날씨·장소·시간 같은 메타정보를 토대로 그림엽서 이미지를 온디바이스에서 생성하는 앱.</li>
 <li><strong>기술</strong>: Kotlin · ONNX Runtime · Python · <a href="https://github.com/jungrok5/ondevice-imagen" target="_blank" rel="noopener">github.com/jungrok5/ondevice-imagen</a> (실기기 검증, 연구 R&amp;D)</li>
@@ -2160,7 +2324,7 @@
 <li><strong>리서치</strong>: 모바일 기기에서 로컬 모델을 이용한 이미지 생성이 어느 수준까지 되는지 리서치.</li>
 </ul>
 <hr />
-<h3>4-8. one-scroll-bible: 다국어 성경 스크롤 웹 (200+개 언어)</h3>
+<h3>4-11. one-scroll-bible: 다국어 성경 스크롤 웹 (200+개 언어)</h3>
 <ul>
 <li><strong>무엇</strong>: 성경 전체의 구속사를 한 화면 스크롤로 풀어낸 다국어 모바일 웹 (200+개 언어).</li>
 <li><strong>기술</strong>: Vanilla JS · Node · Vercel · <a href="https://github.com/jungrok5/one-scroll-bible" target="_blank" rel="noopener">github.com/jungrok5/one-scroll-bible</a> (라이브 · <a href="https://one-scroll-bible.com/" target="_blank" rel="noopener">one-scroll-bible.com</a>)</li>
@@ -2176,7 +2340,7 @@
 <li><strong>DB·데이터</strong>: MSSQL(저장프로시저·SQL Server DB 프로젝트/dacpac), MySQL, MongoDB, Redis(Stack)/Garnet, Dapper, EntityFramework, Protobuf, 샤딩</li>
 <li><strong>네비/물리</strong>: Recast/Detour·DotRecast, 복셀·다이나믹 네비메시, Jitter2, PhysX/UE 물리</li>
 <li><strong>인프라·툴</strong>: Perforce, Git, SVN, Jenkins(CI), .NET Aspire, Redmine/Jira/Confluence, StarUML, ucloud/Linux/Windows</li>
-<li><strong>AI 개발도구</strong>: Claude Code·Agent SDK, MCP(자체 서버 구현), 멀티에이전트 코드리뷰/테스트, 로컬 LLM(llama.cpp·Cline, Qwen/Gemma/Ministral/Nemotron), 온디바이스 자연어 명령</li>
+<li><strong>AI 개발도구</strong>: Claude Code·Agent SDK, Claude Code 스킬 제작, MCP(자체 서버 구현), 멀티에이전트 코드리뷰/테스트, 로컬 LLM(llama.cpp·Cline, Qwen/Gemma/Ministral/Nemotron), 온디바이스 자연어 명령</li>
 <li><strong>전문 분야</strong>: 네트워크·스레딩·메시지 처리, 액터 모델 락프리 동시성, 네비게이션·길찾기, 물리·충돌, 브로드캐스팅·zero-copy, 가상 액터 기반 분산 서버(Orleans)·샤딩, 성능 프로파일링·최적화, 유저 창작·스크립트 런타임, 대규모 부하 테스트, AI 기반 개발 생산성</li>
 </ul>
 <hr />
@@ -2474,6 +2638,26 @@
         ev('section_dwell', { section: lastSec.slice(0, 80), seconds: Math.min(Math.round((Date.now() - lastT) / 1000), 600) });
         lastT = Date.now();
       }
+    });
+  })();
+</script>
+<script>
+  /* 영상은 화면에 보일 때만 받아서 재생하고, 벗어나면 멈춘다. 직접 멈춘 영상은 다시 틀지 않는다. */
+  (function () {
+    var vs = document.querySelectorAll('.shots video');
+    if (!('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        var v = e.target;
+        v._in = e.isIntersecting;
+        if (!v._in) v.pause();
+        else if (!v._stop) { var p = v.play(); if (p) p.catch(function () {}); }
+      });
+    }, { threshold: 0.25 });
+    vs.forEach(function (v) {
+      v.addEventListener('pause', function () { if (v._in && !v.ended) v._stop = true; });
+      v.addEventListener('play', function () { v._stop = false; });
+      io.observe(v);
     });
   })();
 </script>

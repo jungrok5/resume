@@ -1,3 +1,4 @@
+import { useEffect, useRef } from 'react'
 import { profile, timeline, stack, projects } from '../data/resume'
 
 // 이력 텍스트 조각들. 모션 그래픽이 '어떻게'를 보여주고, 여기가 '무엇을 했는지'를 말한다.
@@ -69,17 +70,43 @@ export function Contact() {
   )
 }
 
+// 화면에 보일 때만 받아서 재생하고, 벗어나면 멈춘다. 직접 멈춘 영상은 다시 틀지 않는다.
+function InViewVideo(props) {
+  const ref = useRef(null)
+  useEffect(() => {
+    const v = ref.current
+    let inView = false
+    let stopped = false
+    const onPause = () => { if (inView) stopped = true }
+    const onPlay = () => { stopped = false }
+    const io = new IntersectionObserver(([e]) => {
+      inView = e.isIntersecting
+      if (!inView) v.pause()
+      else if (!stopped) v.play().catch(() => {})
+    }, { threshold: 0.25 })
+    v.addEventListener('pause', onPause)
+    v.addEventListener('play', onPlay)
+    io.observe(v)
+    return () => {
+      io.disconnect()
+      v.removeEventListener('pause', onPause)
+      v.removeEventListener('play', onPlay)
+    }
+  }, [])
+  return <video ref={ref} {...props} loop muted playsInline controls preload="none" />
+}
+
 // 마지막 블록: 개인 프로젝트 · 기술 스택 · 수상 · 학력
 export function Summary() {
   return (
     <div className="summary">
       <div>
         <h3>개인 프로젝트 (GitHub)</h3>
-        {/* 프로젝트 실측 녹화 — media 필드가 있는 프로젝트만 (현재 machine-wilds · Hellfarm), 목록보다 먼저 */}
+        {/* 프로젝트 실측 녹화 — media 필드가 있는 프로젝트만 (현재 WARLORD · A Light Touch · machine-wilds · Hellfarm), 목록보다 먼저 */}
         <div className="summary-media">
           {projects.flatMap((p) => p.media || []).map((m) => (
             <figure key={m.src}>
-              <video src={m.src} poster={m.poster} autoPlay loop muted playsInline controls preload="none" />
+              <InViewVideo src={m.src} poster={m.poster} />
               <figcaption>{m.cap}</figcaption>
             </figure>
           ))}
