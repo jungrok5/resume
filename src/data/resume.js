@@ -412,7 +412,22 @@ export const projects = [
     metric: '영상 · 3D · 인터랙티브',
     points: [
       '화풍마다 만드는 순서와 검사 기준을 Claude Code 스킬로 정리해 같은 품질로 반복 제작. 작품은 페이지에서 바로 재생하거나 직접 조작',
-      '인물 단편 WARLORD · A Light Touch: 천과 머리카락의 움직임을 키 애니메이션 대신 전용 솔버로 계산해 Blender로 렌더. 인물은 Varco 3D, 소리는 ElevenLabs로 생성',
+      '단편 A Light Touch: 손가락·머리카락·천·살의 움직임을 키 애니메이션 대신 전용 솔버로 계산해 Blender로 렌더. 인물은 Varco 3D, 소리는 ElevenLabs로 생성',
+    ],
+  },
+  {
+    name: 'WARLORD',
+    tag: '전투를 앞둔 장군이 병사들에게 말하는 35초 단편',
+    href: 'https://skills.num2323.com/works/digital-actor/',
+    tech: 'Python · Blender(Cycles) · Varco 3D · ElevenLabs · Claude Code',
+    note: 'skills 수록작',
+    metric: '접촉을 물리로 계산',
+    points: [
+      '닿는 순간을 물리로 계산: 칼자루를 쥔 손가락은 접촉을 계산해 맞추고, 망토·모피·머리카락·수염은 키 애니메이션 대신 XPBD 솔버로 시뮬레이션',
+      '말하는 얼굴: 머리 모델에 표정 53개를 가진 얼굴 구조를 입히고, 대사의 발음 시점에 입술을 맞춘 뒤 시선과 눈 깜빡임을 더함',
+    ],
+    media: [
+      { src: 'warlord/warlord.mp4', poster: 'warlord/warlord.jpg', cap: 'WARLORD 전체 영상. 소리를 켜면 대사가 들림' },
     ],
   },
   {

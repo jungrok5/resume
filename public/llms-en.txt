@@ -94,8 +94,12 @@ Full detail (Korean): https://jungrok5.github.io/resume/llms-full.txt
   https://jungrok5.github.io/mmo-server-explained/ (source: https://github.com/jungrok5/mmo-server-explained)
 - **skills**: website of films, 3D worlds and interactive pages made in code. Claude Code skills, Python, Blender,
   three.js (WebGL, WebGPU), Canvas, ffmpeg. Each style has its own skill holding the production steps and checks.
-  In the character shorts WARLORD and A Light Touch, cloth and hair are moved by solvers, not by hand-set keys.
+  In the short A Light Touch, fingers, hair, cloth and skin are moved by solvers, not by hand-set keys.
   https://skills.num2323.com/en/
+- **WARLORD**: 35-second short in which a general speaks to his army before battle. Python, Blender (Cycles), Varco 3D,
+  ElevenLabs, Claude Code. Fingers on the grip are solved for contact; cloak, fur, hair and beard run on an XPBD solver;
+  the face has 53 expressions with lips timed to the words. Joint limits, foot slip and cloth penetration are checked in
+  numbers before rendering. https://skills.num2323.com/en/works/digital-actor/
 - **machine-wilds**: 3D world you walk through in the browser among giant walking machines assembled from code.
   WebGPU, WebGL 2, GLSL, three.js, Node, Playwright, ffmpeg. A patrolling machine's pose is a pure function of the
   world clock, and every machine must pass 27 automated limits before anything is rendered (planted feet slip 0.00 mm).

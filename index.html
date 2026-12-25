@@ -84,6 +84,16 @@
     },
     {
       "@type": "VideoObject",
+      "@id": "https://jungrok5.github.io/resume/#warlord-video",
+      "name": "WARLORD — 전투를 앞둔 장군이 병사들에게 말하는 35초 단편",
+      "description": "개인 프로젝트 WARLORD의 전체 영상. 손가락·망토·머리카락의 접촉을 물리로 계산한 인물 단편.",
+      "thumbnailUrl": "https://jungrok5.github.io/resume/warlord/warlord.jpg",
+      "contentUrl": "https://jungrok5.github.io/resume/warlord/warlord.mp4",
+      "uploadDate": "2026-12-25",
+      "creator": { "@id": "https://jungrok5.github.io/resume/#person" }
+    },
+    {
+      "@type": "VideoObject",
       "@id": "https://jungrok5.github.io/resume/#machine-wilds-video",
       "name": "machine-wilds — 45초 발췌",
       "description": "개인 프로젝트 machine-wilds의 엔진이 그린 45초 무음 영상.",
@@ -301,7 +311,7 @@
       "@type": "ItemList",
       "@id": "https://jungrok5.github.io/resume/#projects",
       "name": "개인 프로젝트 (GitHub)",
-      "numberOfItems": 9,
+      "numberOfItems": 10,
       "itemListOrder": "https://schema.org/ItemListOrderAscending",
       "itemListElement": [
         {
@@ -348,7 +358,7 @@
           "item": {
             "@type": "CreativeWork",
             "name": "skills",
-            "description": "코드로 만든 영상·3D·인터랙티브 작품을 모은 웹사이트. 화풍마다 Claude Code 스킬로: 만드는 순서와 검사 기준을 스킬로 정리해 같은 품질로 반복 제작. 완성된 화면은 프레임 단위로 다시 검수. 인물 단편 WARLORD · A Light Touch: 천과 머리카락의 움직임을 키 애니메이션 대신 전용 솔버로 계산해 Blender로 렌더. 인물은 Varco 3D, 소리는 ElevenLabs로 생성. 브라우저에서 바로 실행: 걸어 다니는 3D 마을, 전투 게임, 설명 영상 등을 페이지에서 바로 재생하거나 직접 조작.",
+            "description": "코드로 만든 영상·3D·인터랙티브 작품을 모은 웹사이트. 화풍마다 Claude Code 스킬로: 만드는 순서와 검사 기준을 스킬로 정리해 같은 품질로 반복 제작. 완성된 화면은 프레임 단위로 다시 검수. 단편 A Light Touch: 손가락·머리카락·천·살의 움직임을 키 애니메이션 대신 전용 솔버로 계산해 Blender로 렌더. 인물은 Varco 3D, 소리는 ElevenLabs로 생성. 브라우저에서 바로 실행: 걸어 다니는 3D 마을, 전투 게임, 설명 영상 등을 페이지에서 바로 재생하거나 직접 조작.",
             "author": {
               "@id": "https://jungrok5.github.io/resume/#person"
             },
@@ -359,6 +369,19 @@
         {
           "@type": "ListItem",
           "position": 4,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "WARLORD",
+            "description": "전투를 앞둔 장군이 병사들에게 말하는 35초 단편. 닿는 순간을 물리로 계산: 칼자루를 쥔 손가락은 접촉을 계산해 맞추고, 망토·모피·머리카락·수염은 키 애니메이션 대신 XPBD 솔버로 시뮬레이션. 말하는 얼굴: 머리 모델에 표정 53개를 가진 얼굴 구조를 입히고, 대사의 발음 시점에 입술을 맞춘 뒤 시선과 눈 깜빡임을 더함. 부품별 생성과 자동 검사: 몸·머리·손·검은 Varco 3D로 따로 생성해 조립. 관절 한계·발 미끄러짐·천 관통을 수치로 검사한 뒤 렌더. 음성과 소리는 ElevenLabs로 생성.",
+            "author": {
+              "@id": "https://jungrok5.github.io/resume/#person"
+            },
+            "url": "https://skills.num2323.com/works/digital-actor/"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
           "item": {
             "@type": "SoftwareSourceCode",
             "name": "machine-wilds",
@@ -374,7 +397,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 5,
+          "position": 6,
           "item": {
             "@type": "SoftwareSourceCode",
             "name": "AI 협업 개발 템플릿",
@@ -396,7 +419,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 6,
+          "position": 7,
           "item": {
             "@type": "SoftwareSourceCode",
             "name": "Hellfarm",
@@ -413,7 +436,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 7,
+          "position": 8,
           "item": {
             "@type": "SoftwareSourceCode",
             "name": "ZeroLlama",
@@ -430,7 +453,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 8,
+          "position": 9,
           "item": {
             "@type": "SoftwareSourceCode",
             "name": "ondevice-imagen",
@@ -450,7 +473,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 9,
+          "position": 10,
           "item": {
             "@type": "SoftwareSourceCode",
             "name": "one-scroll-bible",
@@ -512,7 +535,7 @@
           "name": "오정록의 개인 프로젝트에는 어떤 것이 있나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "개인 프로젝트는 9종입니다. 게임 렉 백서(jungrok5.github.io/mmo-lag-anatomy)는 온라인 게임 렉 원인 228가지를 13개 층으로 정리하고 원인마다 확인 방법·담당 팀·출처를 단 공개 백과(12개 언어)입니다. mmo-server-explained(jungrok5.github.io/mmo-server-explained)는 MMO 서버·네트워크 12개 주제를 코드로 그린 설명 영상으로, 브라우저에서 바로 재생되고 같은 페이지를 MP4로도 굽습니다. skills(skills.num2323.com)는 코드로 만든 영상·3D·인터랙티브 작품을 모은 웹사이트로, 화풍마다 제작 과정을 Claude Code 스킬로 정리해 만들었습니다. machine-wilds(wilds.num2323.com)는 코드로 조립한 거대 보행 기계들 사이를 브라우저에서 걸어 다니는 3D 세계로, 기계의 자세를 시간의 순수 함수로 계산하고 렌더 전에 기계마다 한계값 27개로 자동 검사합니다. AI 협업 개발 템플릿(github.com/jungrok5/ai-code-collaboration-best-practices)은 Claude Code·Copilot·Cursor·Codex·Gemini 어떤 AI 도구로 작업해도 AGENTS.md 하나의 규칙을 읽고 같은 검사를 통과해야 main에 반영되게 하는 GitHub 협업 템플릿입니다. Hellfarm은 동시 1억 2,800만 마리 시뮬레이션을 실측한 핵앤슬래시 액션 게임(Godot·C#)이고, ZeroLlama는 8GB VRAM으로 35B급 모델을 구동하는 로컬 LLM 코딩 클라이언트(TypeScript·llama.cpp)입니다. ondevice-imagen은 Stable Diffusion을 안드로이드 네이티브로 구현한 온디바이스 이미지 생성 앱, one-scroll-bible은 200개 이상 언어를 지원하는 다국어 성경 웹(one-scroll-bible.com)입니다."
+            "text": "개인 프로젝트는 10종입니다. 게임 렉 백서(jungrok5.github.io/mmo-lag-anatomy)는 온라인 게임 렉 원인 228가지를 13개 층으로 정리하고 원인마다 확인 방법·담당 팀·출처를 단 공개 백과(12개 언어)입니다. mmo-server-explained(jungrok5.github.io/mmo-server-explained)는 MMO 서버·네트워크 12개 주제를 코드로 그린 설명 영상으로, 브라우저에서 바로 재생되고 같은 페이지를 MP4로도 굽습니다. skills(skills.num2323.com)는 코드로 만든 영상·3D·인터랙티브 작품을 모은 웹사이트로, 화풍마다 제작 과정을 Claude Code 스킬로 정리해 만들었습니다. WARLORD(skills.num2323.com/works/digital-actor)는 전투를 앞둔 장군이 병사들에게 말하는 35초 단편으로, 손가락·망토·머리카락의 접촉을 물리로 계산했습니다. machine-wilds(wilds.num2323.com)는 코드로 조립한 거대 보행 기계들 사이를 브라우저에서 걸어 다니는 3D 세계로, 기계의 자세를 시간의 순수 함수로 계산하고 렌더 전에 기계마다 한계값 27개로 자동 검사합니다. AI 협업 개발 템플릿(github.com/jungrok5/ai-code-collaboration-best-practices)은 Claude Code·Copilot·Cursor·Codex·Gemini 어떤 AI 도구로 작업해도 AGENTS.md 하나의 규칙을 읽고 같은 검사를 통과해야 main에 반영되게 하는 GitHub 협업 템플릿입니다. Hellfarm은 동시 1억 2,800만 마리 시뮬레이션을 실측한 핵앤슬래시 액션 게임(Godot·C#)이고, ZeroLlama는 8GB VRAM으로 35B급 모델을 구동하는 로컬 LLM 코딩 클라이언트(TypeScript·llama.cpp)입니다. ondevice-imagen은 Stable Diffusion을 안드로이드 네이티브로 구현한 온디바이스 이미지 생성 앱, one-scroll-bible은 200개 이상 언어를 지원하는 다국어 성경 웹(one-scroll-bible.com)입니다."
           }
         },
         {
@@ -1139,8 +1162,28 @@
       <div class="job-sub"><span class="stack">Claude Code 스킬 · Python · Blender · three.js(WebGL·WebGPU) · Canvas · ffmpeg</span></div>
       <ul class="bul">
         <li><b>화풍마다 Claude Code 스킬로</b>: 만드는 순서와 검사 기준을 스킬로 정리해 같은 품질로 반복 제작. 완성된 화면은 프레임 단위로 다시 검수</li>
-        <li><b>인물 단편 WARLORD · A Light Touch</b>: 천과 머리카락의 움직임을 키 애니메이션 대신 전용 솔버로 계산해 Blender로 렌더. 인물은 Varco 3D, 소리는 ElevenLabs로 생성</li>
+        <li><b>단편 A Light Touch</b>: 손가락·머리카락·천·살의 움직임을 키 애니메이션 대신 전용 솔버로 계산해 Blender로 렌더. 인물은 Varco 3D, 소리는 ElevenLabs로 생성</li>
         <li><b>브라우저에서 바로 실행</b>: 걸어 다니는 3D 마을, 전투 게임, 설명 영상 등을 페이지에서 바로 재생하거나 직접 조작</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head">
+        <div class="job-title"><a href="https://skills.num2323.com/works/digital-actor/" target="_blank" rel="noopener">WARLORD</a> <span class="genre">전투를 앞둔 장군이 병사들에게 말하는 35초 단편</span></div>
+        <div class="job-meta">skills 수록작</div>
+      </div>
+      <div class="job-sub"><span class="stack">Python · Blender(Cycles) · Varco 3D · ElevenLabs · Claude Code</span></div>
+      <div class="shots shots--one">
+        <div>
+          <video src="warlord/warlord.mp4" poster="warlord/warlord.jpg" autoplay loop muted playsinline controls></video>
+          <img class="print-img" src="warlord/warlord.jpg" alt="WARLORD 장면">
+          <span class="cap">WARLORD 전체 영상. 소리를 켜면 대사가 들림. <a href="https://skills.num2323.com/works/digital-actor/" target="_blank" rel="noopener" style="display:inline">작품 페이지</a></span>
+        </div>
+      </div>
+      <ul class="bul">
+        <li><b>닿는 순간을 물리로 계산</b>: 칼자루를 쥔 손가락은 접촉을 계산해 맞추고, 망토·모피·머리카락·수염은 키 애니메이션 대신 XPBD 솔버로 시뮬레이션</li>
+        <li><b>말하는 얼굴</b>: 머리 모델에 <span class="metric">표정 53개</span>를 가진 얼굴 구조를 입히고, 대사의 발음 시점에 입술을 맞춘 뒤 시선과 눈 깜빡임을 더함</li>
+        <li><b>부품별 생성과 자동 검사</b>: 몸·머리·손·검은 Varco 3D로 따로 생성해 조립. 관절 한계·발 미끄러짐·천 관통을 수치로 검사한 뒤 렌더. 음성과 소리는 ElevenLabs로 생성</li>
       </ul>
     </div>
 
@@ -1404,8 +1447,16 @@
     <div class="tech">기술: Claude Code 스킬, Python, Blender, three.js(WebGL·WebGPU), Canvas, ffmpeg</div>
     <ul>
       <li>화풍마다 Claude Code 스킬로: 만드는 순서와 검사 기준을 스킬로 정리해 같은 품질로 반복 제작. 완성된 화면은 프레임 단위로 다시 검수</li>
-      <li>인물 단편 WARLORD · A Light Touch: 천과 머리카락의 움직임을 키 애니메이션 대신 전용 솔버로 계산해 Blender로 렌더. 인물은 Varco 3D, 소리는 ElevenLabs로 생성</li>
+      <li>단편 A Light Touch: 손가락·머리카락·천·살의 움직임을 키 애니메이션 대신 전용 솔버로 계산해 Blender로 렌더. 인물은 Varco 3D, 소리는 ElevenLabs로 생성</li>
       <li>브라우저에서 바로 실행: 걸어 다니는 3D 마을, 전투 게임, 설명 영상 등을 페이지에서 바로 재생하거나 직접 조작</li>
+    </ul>
+
+    <div class="exp">WARLORD: 전투를 앞둔 장군이 병사들에게 말하는 35초 단편 <span class="m">· <a href="https://skills.num2323.com/works/digital-actor/" target="_blank" rel="noopener">skills.num2323.com/works/digital-actor</a></span></div>
+    <div class="tech">기술: Python, Blender(Cycles), Varco 3D, ElevenLabs, Claude Code</div>
+    <ul>
+      <li>닿는 순간을 물리로 계산: 칼자루를 쥔 손가락은 접촉을 계산해 맞추고, 망토·모피·머리카락·수염은 키 애니메이션 대신 XPBD 솔버로 시뮬레이션</li>
+      <li>말하는 얼굴: 머리 모델에 표정 53개를 가진 얼굴 구조를 입히고, 대사의 발음 시점에 입술을 맞춘 뒤 시선과 눈 깜빡임을 더함</li>
+      <li>부품별 생성과 자동 검사: 몸·머리·손·검은 Varco 3D로 따로 생성해 조립. 관절 한계·발 미끄러짐·천 관통을 수치로 검사한 뒤 렌더. 음성과 소리는 ElevenLabs로 생성</li>
     </ul>
 
     <div class="exp">machine-wilds: 코드로 조립한 거대 보행 기계들 사이를 브라우저에서 걸어 다니는 3D 세계 <span class="m">· 공개 · <a href="https://wilds.num2323.com/" target="_blank" rel="noopener">wilds.num2323.com</a></span></div>
@@ -2104,12 +2155,30 @@
 <li><strong>무엇</strong>: 코드로 만든 영상·3D·인터랙티브 작품을 모은 웹사이트. 작품을 열면 바로 재생하거나 직접 조작할 수 있다.</li>
 <li><strong>기술</strong>: Claude Code 스킬 · Python · Blender · three.js(WebGL·WebGPU) · Canvas · ffmpeg · <a href="https://skills.num2323.com/" target="_blank" rel="noopener">skills.num2323.com</a> (라이브 · 소스 비공개).</li>
 <li><strong>제작 방식</strong>: 화풍마다 만드는 순서와 검사 기준을 Claude Code 스킬로 정리해 같은 품질로 반복 제작. 완성된 화면은 프레임 단위로 다시 검수.</li>
-<li><strong>인물 단편</strong>: WARLORD, A Light Touch. 천과 머리카락의 움직임을 키 애니메이션 대신 전용 솔버로 계산해 Blender로 렌더. 인물은 Varco 3D, 소리는 ElevenLabs로 생성.</li>
+<li><strong>단편</strong>: A Light Touch. 손가락·머리카락·천·살의 움직임을 키 애니메이션 대신 전용 솔버로 계산해 Blender로 렌더. 인물은 Varco 3D, 소리는 ElevenLabs로 생성.</li>
 <li><strong>실시간·인터랙티브</strong>: 걸어 다니는 3D 마을(은여울 마을), 직접 조작하는 전투 게임(더 타이드 마켓), MMO 서버 설명 영상 등을 브라우저에서 바로 실행. machine-wilds도 여기서 시작해 단독 레포로 분리.</li>
 </ul>
 <hr />
 
-<h3>4-4. machine-wilds: 코드로 조립한 거대 보행 기계들 사이를 브라우저에서 걸어 다니는 3D 세계</h3>
+<h3>4-4. WARLORD: 전투를 앞둔 장군이 병사들에게 말하는 35초 단편</h3>
+<div class="shots shots--one">
+  <div>
+    <video src="warlord/warlord.mp4" poster="warlord/warlord.jpg" autoplay loop muted playsinline controls></video>
+    <img class="print-img" src="warlord/warlord.jpg" alt="WARLORD 장면">
+    <span class="cap">WARLORD 전체 영상. 소리를 켜면 대사가 들림. <a href="https://skills.num2323.com/works/digital-actor/" target="_blank" rel="noopener" style="display:inline">작품 페이지</a></span>
+  </div>
+</div>
+<ul>
+<li><strong>무엇</strong>: 눈 덮인 벌판에서 전투를 앞둔 장군이 병사들에게 말하는 단편. 한 인물의 얼굴과 목소리로 끌고 간다.</li>
+<li><strong>기술</strong>: Python · Blender(Cycles) · Varco 3D · ElevenLabs · Claude Code · <a href="https://skills.num2323.com/works/digital-actor/" target="_blank" rel="noopener">skills.num2323.com/works/digital-actor</a></li>
+<li><strong>닿는 순간을 물리로 계산</strong>: 칼자루를 쥔 손가락은 접촉을 계산해 맞추고, 망토·모피·머리카락·수염은 키 애니메이션 대신 XPBD 솔버로 시뮬레이션.</li>
+<li><strong>말하는 얼굴</strong>: 머리 모델에 표정 53개를 가진 얼굴 구조를 입히고, 대사의 발음 시점에 입술을 맞춘 뒤 시선과 눈 깜빡임을 더함.</li>
+<li><strong>부품별 생성과 자동 검사</strong>: 몸·머리·손·검은 Varco 3D로 따로 생성해 조립. 관절 한계·발 미끄러짐·천 관통을 수치로 검사한 뒤 렌더. 음성과 소리는 ElevenLabs로 생성.</li>
+<li><strong>재사용</strong>: 제작 과정을 Claude Code 스킬로 정리. 같은 방식으로 나이와 체형, 목소리가 다른 등대지기 단편도 제작.</li>
+</ul>
+<hr />
+
+<h3>4-5. machine-wilds: 코드로 조립한 거대 보행 기계들 사이를 브라우저에서 걸어 다니는 3D 세계</h3>
 <div class="shots shots--one">
   <a href="https://wilds.num2323.com/" target="_blank" rel="noopener">
     <video src="machine-wilds/film_highlights.mp4" poster="machine-wilds/film_highlights.jpg" autoplay loop muted playsinline controls></video>
@@ -2128,7 +2197,7 @@
 </ul>
 <hr />
 
-<h3>4-5. AI 협업 개발 템플릿: AI 에이전트와 함께 일하는 팀을 위한 GitHub 협업 템플릿 (여러 AI 도구 · 여러 레포)</h3>
+<h3>4-6. AI 협업 개발 템플릿: AI 에이전트와 함께 일하는 팀을 위한 GitHub 협업 템플릿 (여러 AI 도구 · 여러 레포)</h3>
 <ul>
 <li><strong>무엇</strong>: AI 에이전트와 함께 일하는 팀을 위한 GitHub 협업 템플릿. 여러 AI 도구와 여러 레포를 전제로 한다. 저장소 이름은 ai-code-collaboration-best-practices.</li>
 <li><strong>기술</strong>: GitHub Actions · Claude Code 플러그인(훅·스킬·서브에이전트) · Make · <a href="https://jungrok5.github.io/ai-code-collaboration-best-practices/" target="_blank" rel="noopener">jungrok5.github.io/ai-code-collaboration-best-practices</a> · <a href="https://github.com/jungrok5/ai-code-collaboration-best-practices" target="_blank" rel="noopener">github.com/jungrok5/ai-code-collaboration-best-practices</a> (공개 · MIT)</li>
@@ -2139,7 +2208,7 @@
 </ul>
 <hr />
 
-<h3>4-6. Hellfarm 🔒: 핵앤슬래시 액션 게임 (Windows·Android)</h3>
+<h3>4-7. Hellfarm 🔒: 핵앤슬래시 액션 게임 (Windows·Android)</h3>
 <div class="shots shots--one">
   <a href="hellfarm/battle_100m.mp4" target="_blank" rel="noopener">
     <video src="hellfarm/battle_100m.mp4" poster="hellfarm/battle_100m.jpg" autoplay loop muted playsinline controls></video>
@@ -2158,7 +2227,7 @@
 <li><strong>그리드 빌드 융합</strong>: 직렬 100만 삽입 루프 대신 병렬 이동 패스 안에서 무락(lock-free) 버킷 푸시(CAS)로 재구축. 마지막 직렬 O(n) 단계를 제거해 다중코어 암달 병목 방지. 버킷 체인 순서의 비결정성은 모든 쿼리가 실좌표 거리검사를 하므로 무해.</li>
 </ul>
 <hr />
-<h3>4-7. ZeroLlama 🔒: 소비자용 GPU에서 로컬 모델로 코딩하려고 만든 에이전틱 코딩 클라이언트 (VS Code 확장)</h3>
+<h3>4-8. ZeroLlama 🔒: 소비자용 GPU에서 로컬 모델로 코딩하려고 만든 에이전틱 코딩 클라이언트 (VS Code 확장)</h3>
 <ul>
 <li><strong>무엇</strong>: 소비자용 GPU(4~24GB)에서 양자화된 로컬 모델로 코딩할 수 있게 만든 에이전틱 코딩 클라이언트. 기존 에이전트/런타임은 클라우드 대형 모델을 전제로 설계돼 이 환경에서 제약이 큰데, 그 격차를 아래 레이어로 메웠다.</li>
 <li><strong>기술</strong>: TypeScript · llama.cpp · 🔒 비공개 (pre-alpha) · <code>src/zerollama/</code> 아래 35개 모듈 <strong>27,515 LOC(테스트 제외)</strong> 서브시스템</li>
@@ -2174,7 +2243,7 @@
 <li><strong>리서치</strong>: 소비자용 GPU에서 로컬 모델 코딩이 어느 수준까지 되는지 리서치.</li>
 </ul>
 <hr />
-<h3>4-8. ondevice-imagen: 온디바이스 이미지 생성 앱</h3>
+<h3>4-9. ondevice-imagen: 온디바이스 이미지 생성 앱</h3>
 <ul>
 <li><strong>무엇</strong>: 날씨·장소·시간 같은 메타정보를 토대로 그림엽서 이미지를 온디바이스에서 생성하는 앱.</li>
 <li><strong>기술</strong>: Kotlin · ONNX Runtime · Python · <a href="https://github.com/jungrok5/ondevice-imagen" target="_blank" rel="noopener">github.com/jungrok5/ondevice-imagen</a> (실기기 검증, 연구 R&amp;D)</li>
@@ -2182,7 +2251,7 @@
 <li><strong>리서치</strong>: 모바일 기기에서 로컬 모델을 이용한 이미지 생성이 어느 수준까지 되는지 리서치.</li>
 </ul>
 <hr />
-<h3>4-9. one-scroll-bible: 다국어 성경 스크롤 웹 (200+개 언어)</h3>
+<h3>4-10. one-scroll-bible: 다국어 성경 스크롤 웹 (200+개 언어)</h3>
 <ul>
 <li><strong>무엇</strong>: 성경 전체의 구속사를 한 화면 스크롤로 풀어낸 다국어 모바일 웹 (200+개 언어).</li>
 <li><strong>기술</strong>: Vanilla JS · Node · Vercel · <a href="https://github.com/jungrok5/one-scroll-bible" target="_blank" rel="noopener">github.com/jungrok5/one-scroll-bible</a> (라이브 · <a href="https://one-scroll-bible.com/" target="_blank" rel="noopener">one-scroll-bible.com</a>)</li>
