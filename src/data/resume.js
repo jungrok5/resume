@@ -18,6 +18,7 @@ export const profile = {
     '난제 해결·성능 최적화: 프로파일링으로 CPU·메모리·네트워크·DB 병목 제거, 동접·처리량 수 배',
     '서버 · 클라이언트 · 웹 · DB · 툴 · 개발 인프라 · CI까지 커버하는 풀스택 실무',
     'AI 개발 도구(MCP·에이전트·로컬 LLM) 도입 주도',
+    'AI 에이전트로 기획부터 완성까지: 목표와 검사 기준을 정하고 코드 작성·실행·측정은 에이전트에 맡겨 3D 세계와 단편 영상을 완성 (영상 생성 AI가 아니라 코드로 제작)',
   ],
   recognition: [
     'NCDP 2019 최우수상: "1000 vs 1000 대규모 유저를 채널 없이 서비스 하기 위한 고민들"',
@@ -405,14 +406,14 @@ export const projects = [
   },
   {
     name: 'skills',
-    tag: '코드로 만든 영상·3D·인터랙티브 작품을 모은 웹사이트',
+    tag: 'AI 에이전트와 코드로 만든 영상·3D·인터랙티브 작품을 모은 웹사이트',
     href: 'https://skills.num2323.com/',
     tech: 'Claude Code 스킬 · Python · Blender · three.js(WebGL·WebGPU) · Canvas · ffmpeg',
     note: '라이브 · skills.num2323.com',
     metric: '영상 · 3D · 인터랙티브',
     points: [
-      '화풍마다 만드는 순서와 검사 기준을 Claude Code 스킬로 정리해 같은 품질로 반복 제작. 작품은 페이지에서 바로 재생하거나 직접 조작',
-      '단편 A Light Touch: 손가락·머리카락·천·살의 움직임을 키 애니메이션 대신 전용 솔버로 계산해 Blender로 렌더. 인물은 Varco 3D, 소리는 ElevenLabs로 생성',
+      '영상 생성 AI가 아니라 코드로 제작: Claude Code 에이전트가 짠 코드로 장면과 움직임, 물리를 계산해 프레임을 렌더. 한 장면, 한 동작만 골라 고치고 다시 계산할 수 있음',
+      '사람은 기준을, 에이전트는 구현을: 무엇을 만들지와 통과 기준을 정하면 에이전트가 코드 작성·렌더·측정을 반복. 결과는 수치 검사와 프레임 단위 검수로 판정',
     ],
   },
   {
@@ -423,11 +424,26 @@ export const projects = [
     note: 'skills 수록작',
     metric: '접촉을 물리로 계산',
     points: [
+      '생성은 재료까지만: 인물 모델과 기본 동작은 Varco 3D, 목소리와 소리는 ElevenLabs로 생성하고, 표정·카메라·조명·물리는 Claude Code로 짠 코드로 계산해 Blender로 렌더. 영상 생성 AI는 쓰지 않음',
       '닿는 순간을 물리로 계산: 칼자루를 쥔 손가락은 접촉을 계산해 맞추고, 망토·모피·머리카락·수염은 키 애니메이션 대신 XPBD 솔버로 시뮬레이션',
-      '말하는 얼굴: 머리 모델에 표정 53개를 가진 얼굴 구조를 입히고, 대사의 발음 시점에 입술을 맞춘 뒤 시선과 눈 깜빡임을 더함',
     ],
     media: [
       { src: 'warlord/warlord.mp4', poster: 'warlord/warlord.jpg', cap: 'WARLORD 전체 영상. 소리를 켜면 대사가 들림' },
+    ],
+  },
+  {
+    name: 'A Light Touch',
+    tag: '등불 축제의 밤, 빛나는 홀씨 하나가 손끝에 내려앉는 27초 단편',
+    href: 'https://skills.num2323.com/works/soft-touch-film/',
+    tech: 'Python · Blender(Cycles) · Varco 3D · ElevenLabs · Claude Code',
+    note: 'skills 수록작',
+    metric: '머리카락 42,000가닥 계산',
+    points: [
+      '움직임을 물리로 계산: 손가락·망토·볼살과 머리카락 42,000가닥을 키 애니메이션 대신 전용 솔버로 계산해 Blender로 렌더. 영상 생성 AI는 쓰지 않음',
+      '어색함을 수치로 바꿔 해결: 머리카락 떨림, 발 미끄러짐, 화면 깜빡임을 재는 검사 코드를 두고 에이전트가 원인을 찾아 고침. 머리카락이 프레임마다 방향을 뒤집는 비율 40~50% → 3~12%',
+    ],
+    media: [
+      { src: 'light-touch/light-touch.mp4', poster: 'light-touch/light-touch.jpg', cap: 'A Light Touch 전체 영상. 소리를 켜면 음악이 들림' },
     ],
   },
   {
@@ -438,9 +454,9 @@ export const projects = [
     note: '공개 · PolyForm NC',
     metric: '기계마다 자동 검사 27개',
     points: [
+      '엔진부터 AI 에이전트로 제작: 무엇을 만들지와 통과 기준, 결과 수용은 직접 정하고 엔진·기계·영상의 코드 작성과 렌더·측정은 Claude Code 에이전트가 담당. 영상 생성 AI는 쓰지 않고, 제작 과정은 스킬로 정리해 재사용',
       '걸음은 시간의 순수 함수: 정해진 길을 도는 기계의 자세를 세계 시각만으로 계산해 어느 프레임이든 다시 계산 가능. 발은 지형의 실제 높이·경사에 디디고 디딘 발의 미끄러짐은 실측 0.00 mm',
       '렌더 전 자동 검사: 같은 걸음 코드를 브라우저 없이 Node에서 돌려 기계마다 한계값 27개로 판정. 통과하지 못하면 한계값이 아니라 기계를 고침',
-      'Claude Code로 제작: 무엇을 만들지와 통과 기준, 결과 수용은 직접 정하고 코드 작성·렌더·측정은 에이전트가 담당. 제작 과정은 스킬로 정리해 다른 장소와 기계로도 반복 제작',
     ],
     media: [
       { src: 'machine-wilds/film_highlights.mp4', poster: 'machine-wilds/film_highlights.jpg', cap: 'Machine Wilds 45초 발췌, 무음. 영상 생성 모델이 아니라 엔진이 모든 프레임을 그림. wilds.num2323.com에서 직접 걸어 볼 수 있음' },
@@ -524,5 +540,5 @@ export const stack = {
   '서버 · 분산': ['Orleans', 'gRPC / TCP', 'ASP.NET', 'Node.js', 'IOCP', 'WebSocket'],
   데이터: ['MSSQL · 저장프로시저', 'Redis / Garnet', 'MongoDB', 'EntityFramework', '샤딩'],
   '엔진 · 네비 · 물리': ['Unreal 3/4/5', 'Unity3D', 'Godot', 'Gamebryo', 'Recast / Detour', '복셀 네비메시'],
-  'AI · 인프라': ['Claude · Agent SDK', 'MCP (자체 구현)', '로컬 LLM (llama.cpp)', 'Perforce', 'Jenkins', '.NET Aspire'],
+  'AI · 인프라': ['Claude · Agent SDK', 'Claude Code 스킬 제작', 'MCP (자체 구현)', '로컬 LLM (llama.cpp)', 'Perforce', 'Jenkins', '.NET Aspire'],
 }

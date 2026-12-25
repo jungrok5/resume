@@ -92,14 +92,18 @@ Full detail (Korean): https://jungrok5.github.io/resume/llms-full.txt
   expert-perspective review step. Seven explanation styles explored in 3D (WebGL); production is a
   Claude Code skill (the motion-graphics page of this resume was made the same way).
   https://jungrok5.github.io/mmo-server-explained/ (source: https://github.com/jungrok5/mmo-server-explained)
-- **skills**: website of films, 3D worlds and interactive pages made in code. Claude Code skills, Python, Blender,
-  three.js (WebGL, WebGPU), Canvas, ffmpeg. Each style has its own skill holding the production steps and checks.
-  In the short A Light Touch, fingers, hair, cloth and skin are moved by solvers, not by hand-set keys.
+- **skills**: website of films, 3D worlds and interactive pages made with AI agents and code, not with a video-generation
+  model. Claude Code agents write the code that computes scenes, motion and physics and renders the frames. I set the goal
+  and the pass criteria; the agents write, render and measure. What worked and what failed is kept as Claude Code skills.
   https://skills.num2323.com/en/
 - **WARLORD**: 35-second short in which a general speaks to his army before battle. Python, Blender (Cycles), Varco 3D,
   ElevenLabs, Claude Code. Fingers on the grip are solved for contact; cloak, fur, hair and beard run on an XPBD solver;
   the face has 53 expressions with lips timed to the words. Joint limits, foot slip and cloth penetration are checked in
   numbers before rendering. https://skills.num2323.com/en/works/digital-actor/
+- **A Light Touch**: 27-second short in which a glowing seed lands on a fingertip on the night of a lantern festival.
+  Python, Blender (Cycles), Varco 3D, ElevenLabs, Claude Code. Cloak, cheek and 42,000 hairs are moved by solvers. Agents
+  measured the hair's jitter and fixed its cause: direction flips between frames fell from 40-50% to 3-12%. Only the
+  character, backdrops and sound were generated. https://skills.num2323.com/en/works/soft-touch-film/
 - **machine-wilds**: 3D world you walk through in the browser among giant walking machines assembled from code.
   WebGPU, WebGL 2, GLSL, three.js, Node, Playwright, ffmpeg. A patrolling machine's pose is a pure function of the
   world clock, and every machine must pass 27 automated limits before anything is rendered (planted feet slip 0.00 mm).
