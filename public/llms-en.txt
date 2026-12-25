@@ -92,6 +92,14 @@ Full detail (Korean): https://jungrok5.github.io/resume/llms-full.txt
   expert-perspective review step. Seven explanation styles explored in 3D (WebGL); production is a
   Claude Code skill (the motion-graphics page of this resume was made the same way).
   https://jungrok5.github.io/mmo-server-explained/ (source: https://github.com/jungrok5/mmo-server-explained)
+- **skills**: website of films, 3D worlds and interactive pages made in code. Claude Code skills, Python, Blender,
+  three.js (WebGL, WebGPU), Canvas, ffmpeg. Each style has its own skill holding the production steps and checks.
+  In the character shorts WARLORD and A Light Touch, cloth and hair are moved by solvers, not by hand-set keys.
+  https://skills.num2323.com/en/
+- **machine-wilds**: 3D world you walk through in the browser among giant walking machines assembled from code.
+  WebGPU, WebGL 2, GLSL, three.js, Node, Playwright, ffmpeg. A patrolling machine's pose is a pure function of the
+  world clock, and every machine must pass 27 automated limits before anything is rendered (planted feet slip 0.00 mm).
+  https://wilds.num2323.com/ (source: https://github.com/jungrok5/machine-wilds)
 - **AI Collaboration Dev Template** (ai-code-collaboration-best-practices): GitHub collaboration template
   for teams working with AI agents (multiple AI tools, multiple repos). GitHub Actions, Claude Code plugin
   (hooks, skills, subagents), Make. Whether the work is done with Claude Code, Copilot, Cursor, Codex or
