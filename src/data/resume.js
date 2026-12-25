@@ -424,7 +424,7 @@ export const projects = [
     note: 'skills 수록작',
     metric: '접촉을 물리로 계산',
     points: [
-      '생성은 재료까지만: 인물 모델과 기본 동작은 Varco 3D, 목소리와 소리는 ElevenLabs로 생성하고, 표정·카메라·조명·물리는 Claude Code로 짠 코드로 계산해 Blender로 렌더. 영상 생성 AI는 쓰지 않음',
+      '연출부터 물리까지 코드로 제작: 표정·카메라·조명·물리는 Claude Code로 짠 코드로 계산해 Blender로 렌더. 영상 생성 AI는 쓰지 않음',
       '닿는 순간을 물리로 계산: 칼자루를 쥔 손가락은 접촉을 계산해 맞추고, 망토·모피·머리카락·수염은 키 애니메이션 대신 XPBD 솔버로 시뮬레이션',
     ],
     media: [
